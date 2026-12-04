@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.0",
+  "dataVersion": "0.4.1",
+  "updatedAt": "2026-12-04T04:38:30+00:00",
+  "data": {
+    "name": {
+      "ko": "하늘고양이 카페",
+      "en": "SKY CAT CAFE",
+      "ja": "空猫カフェ"
+    },
+    "description": {
+      "ko": "포트폴리오용 가상 카페",
+      "en": "Fictional cafe for a portfolio",
+      "ja": "ポートフォリオ用の架空カフェ"
+    },
+    "slogan": {
+      "ko": "하늘처럼 맑고, 고양이처럼 포근한 공간.",
+      "en": "Bright as the sky, cozy as a cat.",
+      "ja": "空のように澄み、猫のように心地よい空間。"
+    },
+    "logo": "skycat-mascot.png",
+    "colors": {
+      "sky": "#87CEEB",
+      "deep": "#155E87",
+      "pale": "#EAF6FF",
+      "white": "#FFFFFF",
+      "pink": "#F5CADB",
+      "text": "#263746"
+    },
+    "businessHours": {
+      "demo": true,
+      "timezone": "Asia/Seoul",
+      "open": 540,
+      "close": 1260,
+      "closed": [
+        1
+      ]
+    },
+    "contact": null,
+    "languages": [
+      "ko",
+      "en",
+      "ja"
+    ],
+    "baseCurrency": "KRW",
+    "websiteUrl": "https://chughwa-03.github.io/chunghwa-SkyCatCafe/",
+    "developmentUrl": "https://chughwa-03.github.io/SkyCatCafe-Chrome/",
+    "demoMode": true
+  }
+}

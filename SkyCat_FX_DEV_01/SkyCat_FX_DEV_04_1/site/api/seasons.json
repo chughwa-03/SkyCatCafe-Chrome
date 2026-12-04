@@ -1,0 +1,127 @@
+{
+  "schemaVersion": "1.0",
+  "dataVersion": "0.4.1",
+  "updatedAt": "2026-12-04T04:38:30+00:00",
+  "items": [
+    {
+      "id": "spring",
+      "name": {
+        "ko": "봄",
+        "en": "Spring",
+        "ja": "春"
+      },
+      "startMonthDay": "03-01",
+      "endMonthDay": "05-31",
+      "timezone": "Asia/Seoul",
+      "theme": {
+        "goodsPalette": [
+          "#FFD6E5",
+          "#FFF2F6",
+          "#DDEBD5",
+          "#A9507B"
+        ],
+        "applyWebRedesign": false
+      },
+      "landingHero": null,
+      "cafeHero": null,
+      "goodsBanner": null,
+      "adminAccent": null,
+      "dayBackground": null,
+      "nightBackground": null,
+      "bgm": null,
+      "ambientSound": null,
+      "characterId": "CAT-SPRING",
+      "enabled": true
+    },
+    {
+      "id": "summer",
+      "name": {
+        "ko": "여름",
+        "en": "Summer",
+        "ja": "夏"
+      },
+      "startMonthDay": "06-01",
+      "endMonthDay": "08-31",
+      "timezone": "Asia/Seoul",
+      "theme": {
+        "goodsPalette": [
+          "#42BDE0",
+          "#A8EFE7",
+          "#FFF1B8",
+          "#167B9D"
+        ],
+        "applyWebRedesign": false
+      },
+      "landingHero": null,
+      "cafeHero": null,
+      "goodsBanner": null,
+      "adminAccent": null,
+      "dayBackground": null,
+      "nightBackground": null,
+      "bgm": null,
+      "ambientSound": null,
+      "characterId": "CAT-SUMMER",
+      "enabled": true
+    },
+    {
+      "id": "autumn",
+      "name": {
+        "ko": "가을",
+        "en": "Autumn",
+        "ja": "秋"
+      },
+      "startMonthDay": "09-01",
+      "endMonthDay": "11-30",
+      "timezone": "Asia/Seoul",
+      "theme": {
+        "goodsPalette": [
+          "#DCA878",
+          "#F1BC90",
+          "#F5E6D0",
+          "#98603C"
+        ],
+        "applyWebRedesign": false
+      },
+      "landingHero": null,
+      "cafeHero": null,
+      "goodsBanner": null,
+      "adminAccent": null,
+      "dayBackground": null,
+      "nightBackground": null,
+      "bgm": null,
+      "ambientSound": null,
+      "characterId": "CAT-AUTUMN",
+      "enabled": true
+    },
+    {
+      "id": "winter",
+      "name": {
+        "ko": "겨울",
+        "en": "Winter",
+        "ja": "冬"
+      },
+      "startMonthDay": "12-01",
+      "endMonthDay": "02-last",
+      "timezone": "Asia/Seoul",
+      "theme": {
+        "goodsPalette": [
+          "#D5E9FF",
+          "#DCD8F5",
+          "#FFFFFF",
+          "#416B9B"
+        ],
+        "applyWebRedesign": false
+      },
+      "landingHero": null,
+      "cafeHero": null,
+      "goodsBanner": null,
+      "adminAccent": null,
+      "dayBackground": null,
+      "nightBackground": null,
+      "bgm": null,
+      "ambientSound": null,
+      "characterId": "CAT-WINTER",
+      "enabled": true
+    }
+  ]
+}

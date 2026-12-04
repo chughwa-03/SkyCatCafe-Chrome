@@ -1,0 +1,127 @@
+{
+  "schemaVersion": "1.0",
+  "dataVersion": "0.4.1",
+  "updatedAt": "2026-12-04T04:38:30+00:00",
+  "items": [
+    {
+      "id": "EVENT-SPRING",
+      "title": {
+        "ko": "벚꽃 카페 피크닉",
+        "en": null,
+        "ja": null
+      },
+      "description": {
+        "ko": "기획 이벤트 · 기간 미확정",
+        "en": null,
+        "ja": null
+      },
+      "season": "spring",
+      "startAt": null,
+      "endAt": null,
+      "banner": null,
+      "relatedGoodsIds": [
+        "SPRING-001",
+        "SPRING-002",
+        "SPRING-003",
+        "SPRING-004",
+        "SPRING-005",
+        "SPRING-006",
+        "SPRING-007",
+        "SPRING-008"
+      ],
+      "relatedMenuIds": [],
+      "rewardId": null,
+      "enabled": false
+    },
+    {
+      "id": "EVENT-SUMMER",
+      "title": {
+        "ko": "하늘냥 블루오션",
+        "en": null,
+        "ja": null
+      },
+      "description": {
+        "ko": "기획 이벤트 · 기간 미확정",
+        "en": null,
+        "ja": null
+      },
+      "season": "summer",
+      "startAt": null,
+      "endAt": null,
+      "banner": null,
+      "relatedGoodsIds": [
+        "SUMMER-001",
+        "SUMMER-002",
+        "SUMMER-003",
+        "SUMMER-004",
+        "SUMMER-005",
+        "SUMMER-006",
+        "SUMMER-007",
+        "SUMMER-008"
+      ],
+      "relatedMenuIds": [],
+      "rewardId": null,
+      "enabled": false
+    },
+    {
+      "id": "EVENT-AUTUMN",
+      "title": {
+        "ko": "노을빛 카페 이야기",
+        "en": null,
+        "ja": null
+      },
+      "description": {
+        "ko": "기획 이벤트 · 기간 미확정",
+        "en": null,
+        "ja": null
+      },
+      "season": "autumn",
+      "startAt": null,
+      "endAt": null,
+      "banner": null,
+      "relatedGoodsIds": [
+        "AUTUMN-001",
+        "AUTUMN-002",
+        "AUTUMN-003",
+        "AUTUMN-004",
+        "AUTUMN-005",
+        "AUTUMN-006",
+        "AUTUMN-007",
+        "AUTUMN-008"
+      ],
+      "relatedMenuIds": [],
+      "rewardId": null,
+      "enabled": false
+    },
+    {
+      "id": "EVENT-WINTER",
+      "title": {
+        "ko": "눈꽃 컬렉션 페스티벌",
+        "en": null,
+        "ja": null
+      },
+      "description": {
+        "ko": "기획 이벤트 · 기간 미확정",
+        "en": null,
+        "ja": null
+      },
+      "season": "winter",
+      "startAt": null,
+      "endAt": null,
+      "banner": null,
+      "relatedGoodsIds": [
+        "WINTER-001",
+        "WINTER-002",
+        "WINTER-003",
+        "WINTER-004",
+        "WINTER-005",
+        "WINTER-006",
+        "WINTER-007",
+        "WINTER-008"
+      ],
+      "relatedMenuIds": [],
+      "rewardId": null,
+      "enabled": false
+    }
+  ]
+}

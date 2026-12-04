@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "1.0",
+  "dataVersion": "0.4.1",
+  "updatedAt": "2026-12-04T04:38:30+00:00",
+  "webVersion": "31.2.0",
+  "extensionVersion": "0.0.5",
+  "minSupportedExtensionVersion": "0.0.5",
+  "changes": [
+    "DEV04.1 HTTPS development deployment; approved language sync fix; planned items disabled"
+  ],
+  "endpoints": [
+    "version.json",
+    "menu.json",
+    "goods.json",
+    "seasons.json",
+    "characters.json",
+    "events.json",
+    "notices.json",
+    "store.json",
+    "collections.json",
+    "rewards.json"
+  ],
+  "hashes": {
+    "menu.json": "965fd1e43f20ae50efcb0555b1764aaeddb6413fc1d7733fe9f7921ba7109785",
+    "goods.json": "41d805b855656eb454df9698b0af8f393543b8ce8ec89cd1eefe0571e745e448",
+    "seasons.json": "49ae39988f7f503db40890dd47df8917f88df6310fa92278ba0e7e70a36bf52f",
+    "characters.json": "a32844b94ec69b087a2ab74f6061a87fc0319c0e92721904ad751214ffd90ee6",
+    "events.json": "c6bad96ab8da031892f296d68527b945e3cda41ee6ca7bc33a35948ec293aabc",
+    "notices.json": "18116e569cff419a50ed743d27b4b5bbfe1984a1844c5a005975451a68da0c4e",
+    "store.json": "04835085273940a74ed3b5db97114a55f825b7e6bcd5ea49311eea5f481ce131",
+    "collections.json": "71d73e3b0198d25afd5570151c4e87a1b47efab63275ae175719a3681086fa63",
+    "rewards.json": "21a17f797c15a6c7ad54c40900bc4d5fd4205913cd92ec1b321ffb95f2dd2acc"
+  }
+}

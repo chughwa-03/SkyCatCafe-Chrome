@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "1.0",
+  "dataVersion": "0.4.1",
+  "updatedAt": "2026-12-04T04:38:30+00:00",
+  "items": [
+    {
+      "id": "n1",
+      "title": {
+        "ko": "운영 안내",
+        "en": "Opening hours",
+        "ja": "営業時間"
+      },
+      "content": {
+        "ko": "운영 시간과 휴무일은 매장 안내를 확인해 주세요.",
+        "en": "Check the store information for hours and holidays.",
+        "ja": "店舗案内で営業時間と定休日をご確認ください。"
+      },
+      "type": "demo",
+      "publishedAt": null,
+      "expiresAt": null,
+      "priority": "normal",
+      "pinned": false,
+      "notify": false,
+      "targetPage": "home"
+    },
+    {
+      "id": "n2",
+      "title": {
+        "ko": "세트 메뉴 체험",
+        "en": "Demo sets",
+        "ja": "セット体験"
+      },
+      "content": {
+        "ko": "정해진 메뉴 조합을 담으면 자동 할인이 적용됩니다.",
+        "en": "Matching menus receive an automatic discount.",
+        "ja": "対象商品で自動割引。"
+      },
+      "type": "demo",
+      "publishedAt": null,
+      "expiresAt": null,
+      "priority": "normal",
+      "pinned": false,
+      "notify": false,
+      "targetPage": "home"
+    },
+    {
+      "id": "n3",
+      "title": {
+        "ko": "가상 서비스 안내",
+        "en": "Demo service",
+        "ja": "体験サービス"
+      },
+      "content": {
+        "ko": "모든 주문·예약·쿠폰은 포트폴리오 시연입니다.",
+        "en": "All orders, reservations and vouchers are demonstrations.",
+        "ja": "注文・予約・クーポンはすべて体験です。"
+      },
+      "type": "demo",
+      "publishedAt": null,
+      "expiresAt": null,
+      "priority": "normal",
+      "pinned": false,
+      "notify": false,
+      "targetPage": "home"
+    }
+  ]
+}

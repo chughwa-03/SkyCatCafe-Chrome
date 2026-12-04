@@ -1,0 +1,187 @@
+{
+  "schemaVersion": "1.0",
+  "dataVersion": "0.4.1",
+  "updatedAt": "2026-12-04T04:38:30+00:00",
+  "items": [
+    {
+      "id": "CAT-MUG",
+      "name": {
+        "ko": "머그컵 하늘냥",
+        "en": "Mug Sky Cat",
+        "ja": "マグ空猫"
+      },
+      "baseCharacterId": null,
+      "description": {
+        "ko": "머그컵 하늘냥",
+        "en": "Mug Sky Cat",
+        "ja": "マグ空猫"
+      },
+      "season": "common",
+      "image": "skycat-mascot.png",
+      "pixelImage": "skycat-mascot.png",
+      "poses": [],
+      "accessories": [],
+      "story": null,
+      "unlockRule": null,
+      "status": "reference"
+    },
+    {
+      "id": "CAT-HEART",
+      "name": {
+        "ko": "하트냥",
+        "en": "Heart Cat",
+        "ja": "ハート猫"
+      },
+      "baseCharacterId": null,
+      "description": {
+        "ko": "하트냥",
+        "en": "Heart Cat",
+        "ja": "ハート猫"
+      },
+      "season": "common",
+      "image": null,
+      "pixelImage": null,
+      "poses": [],
+      "accessories": [],
+      "story": null,
+      "unlockRule": null,
+      "status": "reference"
+    },
+    {
+      "id": "CAT-CLOUD",
+      "name": {
+        "ko": "구름냥",
+        "en": "Cloud Cat",
+        "ja": "雲猫"
+      },
+      "baseCharacterId": null,
+      "description": {
+        "ko": "구름냥",
+        "en": "Cloud Cat",
+        "ja": "雲猫"
+      },
+      "season": "common",
+      "image": "assets/api-original/cat-cloud.webp",
+      "pixelImage": "assets/api-original/cat-cloud.webp",
+      "poses": [],
+      "accessories": [],
+      "story": null,
+      "unlockRule": null,
+      "status": "reference"
+    },
+    {
+      "id": "CAT-REST",
+      "name": {
+        "ko": "휴식하는 하늘냥",
+        "en": "Resting Sky Cat",
+        "ja": "お昼寝空猫"
+      },
+      "baseCharacterId": null,
+      "description": {
+        "ko": "휴식하는 하늘냥",
+        "en": "Resting Sky Cat",
+        "ja": "お昼寝空猫"
+      },
+      "season": "common",
+      "image": null,
+      "pixelImage": null,
+      "poses": [],
+      "accessories": [],
+      "story": null,
+      "unlockRule": null,
+      "status": "reference"
+    },
+    {
+      "id": "CAT-SPRING",
+      "name": {
+        "ko": "봄 하늘냥",
+        "en": "Spring Sky Cat",
+        "ja": "春空猫"
+      },
+      "baseCharacterId": "CAT-MUG",
+      "description": {
+        "ko": "봄 하늘냥",
+        "en": "Spring Sky Cat",
+        "ja": "春空猫"
+      },
+      "season": "spring",
+      "image": null,
+      "pixelImage": null,
+      "poses": [],
+      "accessories": [],
+      "story": null,
+      "unlockRule": null,
+      "status": "planned"
+    },
+    {
+      "id": "CAT-SUMMER",
+      "name": {
+        "ko": "여름 하늘냥",
+        "en": "Summer Sky Cat",
+        "ja": "夏空猫"
+      },
+      "baseCharacterId": "CAT-MUG",
+      "description": {
+        "ko": "여름 하늘냥",
+        "en": "Summer Sky Cat",
+        "ja": "夏空猫"
+      },
+      "season": "summer",
+      "image": null,
+      "pixelImage": null,
+      "poses": [],
+      "accessories": [],
+      "story": null,
+      "unlockRule": null,
+      "status": "planned"
+    },
+    {
+      "id": "CAT-AUTUMN",
+      "name": {
+        "ko": "가을 하늘냥",
+        "en": "Autumn Sky Cat",
+        "ja": "秋空猫"
+      },
+      "baseCharacterId": "CAT-MUG",
+      "description": {
+        "ko": "가을 하늘냥",
+        "en": "Autumn Sky Cat",
+        "ja": "秋空猫"
+      },
+      "season": "autumn",
+      "image": null,
+      "pixelImage": null,
+      "poses": [],
+      "accessories": [],
+      "story": null,
+      "unlockRule": null,
+      "status": "planned"
+    },
+    {
+      "id": "CAT-WINTER",
+      "name": {
+        "ko": "겨울 하늘냥",
+        "en": "Winter Sky Cat",
+        "ja": "冬空猫"
+      },
+      "baseCharacterId": "CAT-MUG",
+      "description": {
+        "ko": "겨울 하늘냥",
+        "en": "Winter Sky Cat",
+        "ja": "冬空猫"
+      },
+      "season": "winter",
+      "image": null,
+      "pixelImage": null,
+      "poses": [],
+      "accessories": [],
+      "story": null,
+      "unlockRule": null,
+      "status": "planned"
+    }
+  ],
+  "lifeRules": {
+    "status": "proposal",
+    "adoptionEnabled": false
+  }
+}

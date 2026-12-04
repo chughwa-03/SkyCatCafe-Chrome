@@ -1,0 +1,2832 @@
+{
+  "schemaVersion": "1.0",
+  "dataVersion": "0.4.1",
+  "updatedAt": "2026-12-04T04:38:30+00:00",
+  "items": [
+    {
+      "id": "mug-01",
+      "name": {
+        "ko": "구름 한 모금 머그컵",
+        "en": "Sip of Clouds Mug",
+        "ja": "雲のひとくちマグ"
+      },
+      "description": {
+        "ko": "구름 한 모금 머그컵",
+        "en": "Sip of Clouds Mug",
+        "ja": "雲のひとくちマグ"
+      },
+      "category": "living",
+      "group": "시그니처 머그컵",
+      "season": "common",
+      "characterId": "CAT-MUG",
+      "collectionId": "COL-ORIGINAL",
+      "price": 15000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-mug-01.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "mug-02",
+      "name": {
+        "ko": "하트 한 모금 머그컵",
+        "en": "Sip of Love Mug",
+        "ja": "ハートのひとくちマグ"
+      },
+      "description": {
+        "ko": "하트 한 모금 머그컵",
+        "en": "Sip of Love Mug",
+        "ja": "ハートのひとくちマグ"
+      },
+      "category": "living",
+      "group": "시그니처 머그컵",
+      "season": "common",
+      "characterId": "CAT-HEART",
+      "collectionId": "COL-ORIGINAL",
+      "price": 15000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-mug-02.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "mug-03",
+      "name": {
+        "ko": "몽글구름 머그컵",
+        "en": "Fluffy Cloud Mug",
+        "ja": "ふわふわ雲マグ"
+      },
+      "description": {
+        "ko": "몽글구름 머그컵",
+        "en": "Fluffy Cloud Mug",
+        "ja": "ふわふわ雲マグ"
+      },
+      "category": "living",
+      "group": "시그니처 머그컵",
+      "season": "common",
+      "characterId": "CAT-CLOUD",
+      "collectionId": "COL-ORIGINAL",
+      "price": 15000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-mug-03.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "mug-04",
+      "name": {
+        "ko": "느긋한 오후 머그컵",
+        "en": "Lazy Afternoon Mug",
+        "ja": "のんびり午後マグ"
+      },
+      "description": {
+        "ko": "느긋한 오후 머그컵",
+        "en": "Lazy Afternoon Mug",
+        "ja": "のんびり午後マグ"
+      },
+      "category": "living",
+      "group": "시그니처 머그컵",
+      "season": "common",
+      "characterId": "CAT-REST",
+      "collectionId": "COL-ORIGINAL",
+      "price": 15000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-mug-04.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "tumbler-01",
+      "name": {
+        "ko": "스카이 브리즈 텀블러",
+        "en": "Sky Breeze Tumbler",
+        "ja": "スカイブリーズタンブラー"
+      },
+      "description": {
+        "ko": "스카이 브리즈 텀블러",
+        "en": "Sky Breeze Tumbler",
+        "ja": "スカイブリーズタンブラー"
+      },
+      "category": "living",
+      "group": "텀블러",
+      "season": "common",
+      "characterId": "CAT-MUG",
+      "collectionId": "COL-ORIGINAL",
+      "price": 21000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-tumbler-01.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "tumbler-02",
+      "name": {
+        "ko": "사랑을 담은 텀블러",
+        "en": "Filled with Love Tumbler",
+        "ja": "愛を込めたタンブラー"
+      },
+      "description": {
+        "ko": "사랑을 담은 텀블러",
+        "en": "Filled with Love Tumbler",
+        "ja": "愛を込めたタンブラー"
+      },
+      "category": "living",
+      "group": "텀블러",
+      "season": "common",
+      "characterId": "CAT-HEART",
+      "collectionId": "COL-ORIGINAL",
+      "price": 21000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-tumbler-02.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "tumbler-03",
+      "name": {
+        "ko": "구름 산책 텀블러",
+        "en": "Cloud Walk Tumbler",
+        "ja": "雲のお散歩タンブラー"
+      },
+      "description": {
+        "ko": "구름 산책 텀블러",
+        "en": "Cloud Walk Tumbler",
+        "ja": "雲のお散歩タンブラー"
+      },
+      "category": "living",
+      "group": "텀블러",
+      "season": "common",
+      "characterId": "CAT-CLOUD",
+      "collectionId": "COL-ORIGINAL",
+      "price": 21000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-tumbler-03.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "tumbler-04",
+      "name": {
+        "ko": "나른한 하루 텀블러",
+        "en": "Lazy Day Tumbler",
+        "ja": "のんびり一日タンブラー"
+      },
+      "description": {
+        "ko": "나른한 하루 텀블러",
+        "en": "Lazy Day Tumbler",
+        "ja": "のんびり一日タンブラー"
+      },
+      "category": "living",
+      "group": "텀블러",
+      "season": "common",
+      "characterId": "CAT-REST",
+      "collectionId": "COL-ORIGINAL",
+      "price": 21000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-tumbler-04.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "coaster-01",
+      "name": {
+        "ko": "라떼냥 코스터",
+        "en": "Latte Cat Coaster",
+        "ja": "ラテ猫コースター"
+      },
+      "description": {
+        "ko": "라떼냥 코스터",
+        "en": "Latte Cat Coaster",
+        "ja": "ラテ猫コースター"
+      },
+      "category": "living",
+      "group": "코스터",
+      "season": "common",
+      "characterId": "CAT-MUG",
+      "collectionId": "COL-ORIGINAL",
+      "price": 6000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-coaster-01.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "coaster-02",
+      "name": {
+        "ko": "하트 포근 코스터",
+        "en": "Cozy Heart Coaster",
+        "ja": "ほっこりハートコースター"
+      },
+      "description": {
+        "ko": "하트 포근 코스터",
+        "en": "Cozy Heart Coaster",
+        "ja": "ほっこりハートコースター"
+      },
+      "category": "living",
+      "group": "코스터",
+      "season": "common",
+      "characterId": "CAT-HEART",
+      "collectionId": "COL-ORIGINAL",
+      "price": 6000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-coaster-02.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "coaster-03",
+      "name": {
+        "ko": "솜구름 코스터",
+        "en": "Cotton Cloud Coaster",
+        "ja": "わた雲コースター"
+      },
+      "description": {
+        "ko": "솜구름 코스터",
+        "en": "Cotton Cloud Coaster",
+        "ja": "わた雲コースター"
+      },
+      "category": "living",
+      "group": "코스터",
+      "season": "common",
+      "characterId": "CAT-CLOUD",
+      "collectionId": "COL-ORIGINAL",
+      "price": 6000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-coaster-03.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "coaster-04",
+      "name": {
+        "ko": "햇살 낮잠 코스터",
+        "en": "Sunny Nap Coaster",
+        "ja": "日だまりお昼寝コースター"
+      },
+      "description": {
+        "ko": "햇살 낮잠 코스터",
+        "en": "Sunny Nap Coaster",
+        "ja": "日だまりお昼寝コースター"
+      },
+      "category": "living",
+      "group": "코스터",
+      "season": "common",
+      "characterId": "CAT-REST",
+      "collectionId": "COL-ORIGINAL",
+      "price": 6000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-coaster-04.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "lamp-01",
+      "name": {
+        "ko": "달빛 머그냥 무드등",
+        "en": "Moonlit Mug Cat Lamp",
+        "ja": "月明かりマグ猫ライト"
+      },
+      "description": {
+        "ko": "달빛 머그냥 무드등",
+        "en": "Moonlit Mug Cat Lamp",
+        "ja": "月明かりマグ猫ライト"
+      },
+      "category": "living",
+      "group": "무드등",
+      "season": "common",
+      "characterId": "CAT-MUG",
+      "collectionId": "COL-ORIGINAL",
+      "price": 24000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-lamp-01.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "lamp-02",
+      "name": {
+        "ko": "하트 별빛 무드등",
+        "en": "Starlit Heart Lamp",
+        "ja": "ハート星空ライト"
+      },
+      "description": {
+        "ko": "하트 별빛 무드등",
+        "en": "Starlit Heart Lamp",
+        "ja": "ハート星空ライト"
+      },
+      "category": "living",
+      "group": "무드등",
+      "season": "common",
+      "characterId": "CAT-HEART",
+      "collectionId": "COL-ORIGINAL",
+      "price": 24000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-lamp-02.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "lamp-03",
+      "name": {
+        "ko": "구름 꿈나라 무드등",
+        "en": "Cloud Dream Lamp",
+        "ja": "雲の夢ライト"
+      },
+      "description": {
+        "ko": "구름 꿈나라 무드등",
+        "en": "Cloud Dream Lamp",
+        "ja": "雲の夢ライト"
+      },
+      "category": "living",
+      "group": "무드등",
+      "season": "common",
+      "characterId": "CAT-CLOUD",
+      "collectionId": "COL-ORIGINAL",
+      "price": 24000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-lamp-03.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "lamp-04",
+      "name": {
+        "ko": "편안한 밤 무드등",
+        "en": "Peaceful Night Lamp",
+        "ja": "やすらぎの夜ライト"
+      },
+      "description": {
+        "ko": "편안한 밤 무드등",
+        "en": "Peaceful Night Lamp",
+        "ja": "やすらぎの夜ライト"
+      },
+      "category": "living",
+      "group": "무드등",
+      "season": "common",
+      "characterId": "CAT-REST",
+      "collectionId": "COL-ORIGINAL",
+      "price": 24000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-lamp-04.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "plush-01",
+      "name": {
+        "ko": "폭신 라떼냥 봉제인형",
+        "en": "Fluffy Latte Cat Plush",
+        "ja": "ふわふわラテ猫ぬいぐるみ"
+      },
+      "description": {
+        "ko": "폭신 라떼냥 봉제인형",
+        "en": "Fluffy Latte Cat Plush",
+        "ja": "ふわふわラテ猫ぬいぐるみ"
+      },
+      "category": "collect",
+      "group": "봉제인형",
+      "season": "common",
+      "characterId": "CAT-MUG",
+      "collectionId": "COL-ORIGINAL",
+      "price": 22000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-plush-01.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "plush-02",
+      "name": {
+        "ko": "꼬옥 하트냥 봉제인형",
+        "en": "Huggable Heart Cat Plush",
+        "ja": "ぎゅっとハート猫ぬいぐるみ"
+      },
+      "description": {
+        "ko": "꼬옥 하트냥 봉제인형",
+        "en": "Huggable Heart Cat Plush",
+        "ja": "ぎゅっとハート猫ぬいぐるみ"
+      },
+      "category": "collect",
+      "group": "봉제인형",
+      "season": "common",
+      "characterId": "CAT-HEART",
+      "collectionId": "COL-ORIGINAL",
+      "price": 22000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-plush-02.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "plush-03",
+      "name": {
+        "ko": "꿈꾸는 구름냥 봉제인형",
+        "en": "Dreaming Cloud Cat Plush",
+        "ja": "夢見る雲猫ぬいぐるみ"
+      },
+      "description": {
+        "ko": "꿈꾸는 구름냥 봉제인형",
+        "en": "Dreaming Cloud Cat Plush",
+        "ja": "夢見る雲猫ぬいぐるみ"
+      },
+      "category": "collect",
+      "group": "봉제인형",
+      "season": "common",
+      "characterId": "CAT-CLOUD",
+      "collectionId": "COL-ORIGINAL",
+      "price": 22000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-plush-03.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "plush-04",
+      "name": {
+        "ko": "데굴데굴 낮잠냥 봉제인형",
+        "en": "Rolling Nap Cat Plush",
+        "ja": "ごろごろお昼寝猫ぬいぐるみ"
+      },
+      "description": {
+        "ko": "데굴데굴 낮잠냥 봉제인형",
+        "en": "Rolling Nap Cat Plush",
+        "ja": "ごろごろお昼寝猫ぬいぐるみ"
+      },
+      "category": "collect",
+      "group": "봉제인형",
+      "season": "common",
+      "characterId": "CAT-REST",
+      "collectionId": "COL-ORIGINAL",
+      "price": 22000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-plush-04.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "acrylic-keyring-01",
+      "name": {
+        "ko": "커피 산책 아크릴 키링",
+        "en": "Coffee Walk Acrylic Keyring",
+        "ja": "コーヒー散歩アクリルキーホルダー"
+      },
+      "description": {
+        "ko": "커피 산책 아크릴 키링",
+        "en": "Coffee Walk Acrylic Keyring",
+        "ja": "コーヒー散歩アクリルキーホルダー"
+      },
+      "category": "collect",
+      "group": "아크릴 키링",
+      "season": "common",
+      "characterId": "CAT-MUG",
+      "collectionId": "COL-ORIGINAL",
+      "price": 7000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-acrylic-keyring-01.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "acrylic-keyring-02",
+      "name": {
+        "ko": "하트 선물 아크릴 키링",
+        "en": "Heart Gift Acrylic Keyring",
+        "ja": "ハートギフトアクリルキーホルダー"
+      },
+      "description": {
+        "ko": "하트 선물 아크릴 키링",
+        "en": "Heart Gift Acrylic Keyring",
+        "ja": "ハートギフトアクリルキーホルダー"
+      },
+      "category": "collect",
+      "group": "아크릴 키링",
+      "season": "common",
+      "characterId": "CAT-HEART",
+      "collectionId": "COL-ORIGINAL",
+      "price": 7000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-acrylic-keyring-02.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "acrylic-keyring-03",
+      "name": {
+        "ko": "구름 여행 아크릴 키링",
+        "en": "Cloud Journey Acrylic Keyring",
+        "ja": "雲の旅アクリルキーホルダー"
+      },
+      "description": {
+        "ko": "구름 여행 아크릴 키링",
+        "en": "Cloud Journey Acrylic Keyring",
+        "ja": "雲の旅アクリルキーホルダー"
+      },
+      "category": "collect",
+      "group": "아크릴 키링",
+      "season": "common",
+      "characterId": "CAT-CLOUD",
+      "collectionId": "COL-ORIGINAL",
+      "price": 7000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-acrylic-keyring-03.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "acrylic-keyring-04",
+      "name": {
+        "ko": "느긋한 발걸음 아크릴 키링",
+        "en": "Easy Steps Acrylic Keyring",
+        "ja": "のんびり歩くアクリルキーホルダー"
+      },
+      "description": {
+        "ko": "느긋한 발걸음 아크릴 키링",
+        "en": "Easy Steps Acrylic Keyring",
+        "ja": "のんびり歩くアクリルキーホルダー"
+      },
+      "category": "collect",
+      "group": "아크릴 키링",
+      "season": "common",
+      "characterId": "CAT-REST",
+      "collectionId": "COL-ORIGINAL",
+      "price": 7000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-acrylic-keyring-04.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "plush-keyring-01",
+      "name": {
+        "ko": "미니 머그냥 인형 키링",
+        "en": "Mini Mug Cat Plush Keyring",
+        "ja": "ミニマグ猫ぬいぐるみキーホルダー"
+      },
+      "description": {
+        "ko": "미니 머그냥 인형 키링",
+        "en": "Mini Mug Cat Plush Keyring",
+        "ja": "ミニマグ猫ぬいぐるみキーホルダー"
+      },
+      "category": "collect",
+      "group": "인형 키링",
+      "season": "common",
+      "characterId": "CAT-MUG",
+      "collectionId": "COL-ORIGINAL",
+      "price": 10000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-plush-keyring-01.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "plush-keyring-02",
+      "name": {
+        "ko": "미니 사랑냥 인형 키링",
+        "en": "Mini Love Cat Plush Keyring",
+        "ja": "ミニハート猫ぬいぐるみキーホルダー"
+      },
+      "description": {
+        "ko": "미니 사랑냥 인형 키링",
+        "en": "Mini Love Cat Plush Keyring",
+        "ja": "ミニハート猫ぬいぐるみキーホルダー"
+      },
+      "category": "collect",
+      "group": "인형 키링",
+      "season": "common",
+      "characterId": "CAT-HEART",
+      "collectionId": "COL-ORIGINAL",
+      "price": 10000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-plush-keyring-02.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "plush-keyring-03",
+      "name": {
+        "ko": "미니 솜구름냥 인형 키링",
+        "en": "Mini Cotton Cloud Cat Keyring",
+        "ja": "ミニわた雲猫ぬいぐるみキーホルダー"
+      },
+      "description": {
+        "ko": "미니 솜구름냥 인형 키링",
+        "en": "Mini Cotton Cloud Cat Keyring",
+        "ja": "ミニわた雲猫ぬいぐるみキーホルダー"
+      },
+      "category": "collect",
+      "group": "인형 키링",
+      "season": "common",
+      "characterId": "CAT-CLOUD",
+      "collectionId": "COL-ORIGINAL",
+      "price": 10000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-plush-keyring-03.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "plush-keyring-04",
+      "name": {
+        "ko": "미니 뒹굴냥 인형 키링",
+        "en": "Mini Rolling Cat Plush Keyring",
+        "ja": "ミニごろ寝猫ぬいぐるみキーホルダー"
+      },
+      "description": {
+        "ko": "미니 뒹굴냥 인형 키링",
+        "en": "Mini Rolling Cat Plush Keyring",
+        "ja": "ミニごろ寝猫ぬいぐるみキーホルダー"
+      },
+      "category": "collect",
+      "group": "인형 키링",
+      "season": "common",
+      "characterId": "CAT-REST",
+      "collectionId": "COL-ORIGINAL",
+      "price": 10000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-plush-keyring-04.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "stand-01",
+      "name": {
+        "ko": "카페 오픈 아크릴 스탠드",
+        "en": "Cafe Open Acrylic Stand",
+        "ja": "カフェオープンアクリルスタンド"
+      },
+      "description": {
+        "ko": "카페 오픈 아크릴 스탠드",
+        "en": "Cafe Open Acrylic Stand",
+        "ja": "カフェオープンアクリルスタンド"
+      },
+      "category": "collect",
+      "group": "아크릴 스탠드",
+      "season": "common",
+      "characterId": "CAT-MUG",
+      "collectionId": "COL-ORIGINAL",
+      "price": 10000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-stand-01.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "stand-02",
+      "name": {
+        "ko": "하트 가득 아크릴 스탠드",
+        "en": "Full of Hearts Acrylic Stand",
+        "ja": "ハートいっぱいアクリルスタンド"
+      },
+      "description": {
+        "ko": "하트 가득 아크릴 스탠드",
+        "en": "Full of Hearts Acrylic Stand",
+        "ja": "ハートいっぱいアクリルスタンド"
+      },
+      "category": "collect",
+      "group": "아크릴 스탠드",
+      "season": "common",
+      "characterId": "CAT-HEART",
+      "collectionId": "COL-ORIGINAL",
+      "price": 10000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-stand-02.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "stand-03",
+      "name": {
+        "ko": "구름 위 쉼터 아크릴 스탠드",
+        "en": "Cloud Retreat Acrylic Stand",
+        "ja": "雲の上の休憩所アクリルスタンド"
+      },
+      "description": {
+        "ko": "구름 위 쉼터 아크릴 스탠드",
+        "en": "Cloud Retreat Acrylic Stand",
+        "ja": "雲の上の休憩所アクリルスタンド"
+      },
+      "category": "collect",
+      "group": "아크릴 스탠드",
+      "season": "common",
+      "characterId": "CAT-CLOUD",
+      "collectionId": "COL-ORIGINAL",
+      "price": 10000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-stand-03.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "stand-04",
+      "name": {
+        "ko": "오늘은 휴식 아크릴 스탠드",
+        "en": "Rest Day Acrylic Stand",
+        "ja": "今日はお休みアクリルスタンド"
+      },
+      "description": {
+        "ko": "오늘은 휴식 아크릴 스탠드",
+        "en": "Rest Day Acrylic Stand",
+        "ja": "今日はお休みアクリルスタンド"
+      },
+      "category": "collect",
+      "group": "아크릴 스탠드",
+      "season": "common",
+      "characterId": "CAT-REST",
+      "collectionId": "COL-ORIGINAL",
+      "price": 10000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-stand-04.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "stickers-01",
+      "name": {
+        "ko": "라떼 타임 도트 스티커 세트",
+        "en": "Latte Time Pixel Stickers",
+        "ja": "ラテタイムドットステッカーセット"
+      },
+      "description": {
+        "ko": "라떼 타임 도트 스티커 세트",
+        "en": "Latte Time Pixel Stickers",
+        "ja": "ラテタイムドットステッカーセット"
+      },
+      "category": "stationery",
+      "group": "도트 스티커 세트",
+      "season": "common",
+      "characterId": "CAT-MUG",
+      "collectionId": "COL-ORIGINAL",
+      "price": 4000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-stickers-01.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "stickers-02",
+      "name": {
+        "ko": "핑크 하트 도트 스티커 세트",
+        "en": "Pink Heart Pixel Stickers",
+        "ja": "ピンクハートドットステッカーセット"
+      },
+      "description": {
+        "ko": "핑크 하트 도트 스티커 세트",
+        "en": "Pink Heart Pixel Stickers",
+        "ja": "ピンクハートドットステッカーセット"
+      },
+      "category": "stationery",
+      "group": "도트 스티커 세트",
+      "season": "common",
+      "characterId": "CAT-HEART",
+      "collectionId": "COL-ORIGINAL",
+      "price": 4000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-stickers-02.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "stickers-03",
+      "name": {
+        "ko": "하늘 꿈결 도트 스티커 세트",
+        "en": "Sky Dream Pixel Stickers",
+        "ja": "空の夢ドットステッカーセット"
+      },
+      "description": {
+        "ko": "하늘 꿈결 도트 스티커 세트",
+        "en": "Sky Dream Pixel Stickers",
+        "ja": "空の夢ドットステッカーセット"
+      },
+      "category": "stationery",
+      "group": "도트 스티커 세트",
+      "season": "common",
+      "characterId": "CAT-CLOUD",
+      "collectionId": "COL-ORIGINAL",
+      "price": 4000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-stickers-03.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "stickers-04",
+      "name": {
+        "ko": "뒹굴뒹굴 도트 스티커 세트",
+        "en": "Rolling Cat Pixel Stickers",
+        "ja": "ごろごろドットステッカーセット"
+      },
+      "description": {
+        "ko": "뒹굴뒹굴 도트 스티커 세트",
+        "en": "Rolling Cat Pixel Stickers",
+        "ja": "ごろごろドットステッカーセット"
+      },
+      "category": "stationery",
+      "group": "도트 스티커 세트",
+      "season": "common",
+      "characterId": "CAT-REST",
+      "collectionId": "COL-ORIGINAL",
+      "price": 4000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-stickers-04.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "postcard-01",
+      "name": {
+        "ko": "카페에서 온 엽서 세트",
+        "en": "Letters from the Cafe Postcards",
+        "ja": "カフェからの便りポストカードセット"
+      },
+      "description": {
+        "ko": "카페에서 온 엽서 세트",
+        "en": "Letters from the Cafe Postcards",
+        "ja": "カフェからの便りポストカードセット"
+      },
+      "category": "stationery",
+      "group": "엽서 세트",
+      "season": "common",
+      "characterId": "CAT-MUG",
+      "collectionId": "COL-ORIGINAL",
+      "price": 3000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-postcard-01.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "postcard-02",
+      "name": {
+        "ko": "마음을 전하는 엽서 세트",
+        "en": "Share Your Heart Postcards",
+        "ja": "気持ちを伝えるポストカードセット"
+      },
+      "description": {
+        "ko": "마음을 전하는 엽서 세트",
+        "en": "Share Your Heart Postcards",
+        "ja": "気持ちを伝えるポストカードセット"
+      },
+      "category": "stationery",
+      "group": "엽서 세트",
+      "season": "common",
+      "characterId": "CAT-HEART",
+      "collectionId": "COL-ORIGINAL",
+      "price": 3000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-postcard-02.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "postcard-03",
+      "name": {
+        "ko": "구름 너머 엽서 세트",
+        "en": "Beyond the Clouds Postcards",
+        "ja": "雲の向こうポストカードセット"
+      },
+      "description": {
+        "ko": "구름 너머 엽서 세트",
+        "en": "Beyond the Clouds Postcards",
+        "ja": "雲の向こうポストカードセット"
+      },
+      "category": "stationery",
+      "group": "엽서 세트",
+      "season": "common",
+      "characterId": "CAT-CLOUD",
+      "collectionId": "COL-ORIGINAL",
+      "price": 3000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-postcard-03.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "postcard-04",
+      "name": {
+        "ko": "쉬어가는 하루 엽서 세트",
+        "en": "Slow Day Postcards",
+        "ja": "ひと休みポストカードセット"
+      },
+      "description": {
+        "ko": "쉬어가는 하루 엽서 세트",
+        "en": "Slow Day Postcards",
+        "ja": "ひと休みポストカードセット"
+      },
+      "category": "stationery",
+      "group": "엽서 세트",
+      "season": "common",
+      "characterId": "CAT-REST",
+      "collectionId": "COL-ORIGINAL",
+      "price": 3000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-postcard-04.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "bag-01",
+      "name": {
+        "ko": "카페 피크닉 에코백",
+        "en": "Cafe Picnic Tote",
+        "ja": "カフェピクニックトート"
+      },
+      "description": {
+        "ko": "카페 피크닉 에코백",
+        "en": "Cafe Picnic Tote",
+        "ja": "カフェピクニックトート"
+      },
+      "category": "stationery",
+      "group": "에코백",
+      "season": "common",
+      "characterId": "CAT-MUG",
+      "collectionId": "COL-ORIGINAL",
+      "price": 18000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-bag-01.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "bag-02",
+      "name": {
+        "ko": "하트 데일리 에코백",
+        "en": "Heart Daily Tote",
+        "ja": "ハートデイリートート"
+      },
+      "description": {
+        "ko": "하트 데일리 에코백",
+        "en": "Heart Daily Tote",
+        "ja": "ハートデイリートート"
+      },
+      "category": "stationery",
+      "group": "에코백",
+      "season": "common",
+      "characterId": "CAT-HEART",
+      "collectionId": "COL-ORIGINAL",
+      "price": 18000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-bag-02.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "bag-03",
+      "name": {
+        "ko": "구름 산책길 에코백",
+        "en": "Cloud Path Tote",
+        "ja": "雲のお散歩トート"
+      },
+      "description": {
+        "ko": "구름 산책길 에코백",
+        "en": "Cloud Path Tote",
+        "ja": "雲のお散歩トート"
+      },
+      "category": "stationery",
+      "group": "에코백",
+      "season": "common",
+      "characterId": "CAT-CLOUD",
+      "collectionId": "COL-ORIGINAL",
+      "price": 18000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-bag-03.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "bag-04",
+      "name": {
+        "ko": "여유로운 주말 에코백",
+        "en": "Relaxed Weekend Tote",
+        "ja": "ゆったり週末トート"
+      },
+      "description": {
+        "ko": "여유로운 주말 에코백",
+        "en": "Relaxed Weekend Tote",
+        "ja": "ゆったり週末トート"
+      },
+      "category": "stationery",
+      "group": "에코백",
+      "season": "common",
+      "characterId": "CAT-REST",
+      "collectionId": "COL-ORIGINAL",
+      "price": 18000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-bag-04.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "keycap-01",
+      "name": {
+        "ko": "스카이캣 픽셀 컬렉션 키캡 키링",
+        "en": "Sky Cat Pixel Collection Keycap Keyring",
+        "ja": "空猫ピクセルコレクションキーキャップキーホルダー"
+      },
+      "description": {
+        "ko": "스카이캣 픽셀 컬렉션 키캡 키링",
+        "en": "Sky Cat Pixel Collection Keycap Keyring",
+        "ja": "空猫ピクセルコレクションキーキャップキーホルダー"
+      },
+      "category": "digital",
+      "group": "키캡 키링",
+      "season": "common",
+      "characterId": null,
+      "collectionId": "COL-ORIGINAL",
+      "price": 13000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-keycap-01.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "keycap-02",
+      "name": {
+        "ko": "하트냥 두근두근 키캡 키링",
+        "en": "Heart Cat Flutter Keycap Keyring",
+        "ja": "ハート猫ときめきキーキャップキーホルダー"
+      },
+      "description": {
+        "ko": "하트냥 두근두근 키캡 키링",
+        "en": "Heart Cat Flutter Keycap Keyring",
+        "ja": "ハート猫ときめきキーキャップキーホルダー"
+      },
+      "category": "digital",
+      "group": "키캡 키링",
+      "season": "common",
+      "characterId": "CAT-HEART",
+      "collectionId": "COL-ORIGINAL",
+      "price": 13000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-keycap-02.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "keycap-03",
+      "name": {
+        "ko": "구름냥 포근한 꿈 키캡 키링",
+        "en": "Cloud Cat Cozy Dream Keycap Keyring",
+        "ja": "雲猫の夢キーキャップキーホルダー"
+      },
+      "description": {
+        "ko": "구름냥 포근한 꿈 키캡 키링",
+        "en": "Cloud Cat Cozy Dream Keycap Keyring",
+        "ja": "雲猫の夢キーキャップキーホルダー"
+      },
+      "category": "digital",
+      "group": "키캡 키링",
+      "season": "common",
+      "characterId": "CAT-CLOUD",
+      "collectionId": "COL-ORIGINAL",
+      "price": 13000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-keycap-03.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "keycap-04",
+      "name": {
+        "ko": "하늘고양이 릴랙스 키캡 키링",
+        "en": "Sky Cat Relax Keycap Keyring",
+        "ja": "空猫リラックスキーキャップキーホルダー"
+      },
+      "description": {
+        "ko": "하늘고양이 릴랙스 키캡 키링",
+        "en": "Sky Cat Relax Keycap Keyring",
+        "ja": "空猫リラックスキーキャップキーホルダー"
+      },
+      "category": "digital",
+      "group": "키캡 키링",
+      "season": "common",
+      "characterId": "CAT-REST",
+      "collectionId": "COL-ORIGINAL",
+      "price": 13000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-keycap-04.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 30,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "keyboard-01",
+      "name": {
+        "ko": "스카이캣 클라우드 키보드",
+        "en": "Sky Cat Cloud Keyboard",
+        "ja": "空猫クラウドキーボード"
+      },
+      "description": {
+        "ko": "스카이캣 클라우드 키보드",
+        "en": "Sky Cat Cloud Keyboard",
+        "ja": "空猫クラウドキーボード"
+      },
+      "category": "digital",
+      "group": "하늘고양이 키보드",
+      "season": "common",
+      "characterId": null,
+      "collectionId": "COL-ORIGINAL",
+      "price": 59000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-keyboard-01.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 15,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "mouse-01",
+      "name": {
+        "ko": "스카이캣 포근 마우스",
+        "en": "Sky Cat Cozy Mouse",
+        "ja": "空猫ほっこりマウス"
+      },
+      "description": {
+        "ko": "스카이캣 포근 마우스",
+        "en": "Sky Cat Cozy Mouse",
+        "ja": "空猫ほっこりマウス"
+      },
+      "category": "digital",
+      "group": "하늘고양이 마우스",
+      "season": "common",
+      "characterId": null,
+      "collectionId": "COL-ORIGINAL",
+      "price": 29000,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-mouse-01.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 15,
+      "featured": false,
+      "collectible": true,
+      "components": []
+    },
+    {
+      "id": "bundle-01",
+      "name": {
+        "ko": "스카이캣 데스크 듀오 세트",
+        "en": "Sky Cat Desk Duo Set",
+        "ja": "空猫デスクデュオセット"
+      },
+      "description": {
+        "ko": "스카이캣 데스크 듀오 세트",
+        "en": "Sky Cat Desk Duo Set",
+        "ja": "空猫デスクデュオセット"
+      },
+      "category": "digital",
+      "group": "키보드 마우스 세트",
+      "season": "common",
+      "characterId": null,
+      "collectionId": "COL-ORIGINAL",
+      "price": 70400,
+      "currency": "KRW",
+      "image": "assets/api-original/goods-bundle-01.webp",
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": null,
+      "limited": false,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "demoStock": 15,
+      "featured": false,
+      "collectible": true,
+      "components": [
+        "keyboard-01",
+        "mouse-01"
+      ]
+    },
+    {
+      "id": "SPRING-001",
+      "name": {
+        "ko": "벚꽃 한 모금 머그컵",
+        "en": null,
+        "ja": null
+      },
+      "description": {
+        "ko": "하늘색 도자기·머그냥·꽃잎",
+        "en": null,
+        "ja": null
+      },
+      "category": "seasonal",
+      "season": "spring",
+      "characterId": "CAT-SPRING",
+      "collectionId": "COL-SPRING",
+      "price": 16000,
+      "currency": "KRW",
+      "image": null,
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": "하늘색 도자기·머그냥·꽃잎",
+      "limited": true,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "planned",
+      "demoStock": null,
+      "featured": false,
+      "collectible": true,
+      "components": [],
+      "designBackground": "벚꽃 테이블"
+    },
+    {
+      "id": "SPRING-002",
+      "name": {
+        "ko": "꽃잎 하늘냥 아크릴 키링",
+        "en": null,
+        "ja": null
+      },
+      "description": {
+        "ko": "꽃잎을 안은 하트냥·투명 아크릴",
+        "en": null,
+        "ja": null
+      },
+      "category": "seasonal",
+      "season": "spring",
+      "characterId": "CAT-SPRING",
+      "collectionId": "COL-SPRING",
+      "price": 8000,
+      "currency": "KRW",
+      "image": null,
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": "꽃잎을 안은 하트냥·투명 아크릴",
+      "limited": true,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "planned",
+      "demoStock": null,
+      "featured": false,
+      "collectible": true,
+      "components": [],
+      "designBackground": "흩날리는 꽃잎"
+    },
+    {
+      "id": "SPRING-003",
+      "name": {
+        "ko": "봄나들이 에코백",
+        "en": null,
+        "ja": null
+      },
+      "description": {
+        "ko": "아이보리 캔버스·꽃밭 고양이 자수",
+        "en": null,
+        "ja": null
+      },
+      "category": "seasonal",
+      "season": "spring",
+      "characterId": "CAT-SPRING",
+      "collectionId": "COL-SPRING",
+      "price": 19000,
+      "currency": "KRW",
+      "image": null,
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": "아이보리 캔버스·꽃밭 고양이 자수",
+      "limited": true,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "planned",
+      "demoStock": null,
+      "featured": false,
+      "collectible": true,
+      "components": [],
+      "designBackground": "피크닉"
+    },
+    {
+      "id": "SPRING-004",
+      "name": {
+        "ko": "벚꽃냥 키캡",
+        "en": null,
+        "ja": null
+      },
+      "description": {
+        "ko": "벚꽃 누워냥·분홍 레진",
+        "en": null,
+        "ja": null
+      },
+      "category": "seasonal",
+      "season": "spring",
+      "characterId": "CAT-SPRING",
+      "collectionId": "COL-SPRING",
+      "price": 12000,
+      "currency": "KRW",
+      "image": null,
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": "벚꽃 누워냥·분홍 레진",
+      "limited": true,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "planned",
+      "demoStock": null,
+      "featured": false,
+      "collectible": true,
+      "components": [],
+      "designBackground": "꽃잎 반사광"
+    },
+    {
+      "id": "SPRING-005",
+      "name": {
+        "ko": "딸기 하트냥 인형",
+        "en": null,
+        "ja": null
+      },
+      "description": {
+        "ko": "딸기 하트·흰 극세사",
+        "en": null,
+        "ja": null
+      },
+      "category": "seasonal",
+      "season": "spring",
+      "characterId": "CAT-SPRING",
+      "collectionId": "COL-SPRING",
+      "price": 24000,
+      "currency": "KRW",
+      "image": null,
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": "딸기 하트·흰 극세사",
+      "limited": true,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "planned",
+      "demoStock": null,
+      "featured": false,
+      "collectible": true,
+      "components": [],
+      "designBackground": "딸기 패브릭"
+    },
+    {
+      "id": "SPRING-006",
+      "name": {
+        "ko": "봄날의 하늘 스티커 세트",
+        "en": null,
+        "ja": null
+      },
+      "description": {
+        "ko": "기존 캐릭터 봄 포즈·무광 도트",
+        "en": null,
+        "ja": null
+      },
+      "category": "seasonal",
+      "season": "spring",
+      "characterId": "CAT-SPRING",
+      "collectionId": "COL-SPRING",
+      "price": 5000,
+      "currency": "KRW",
+      "image": null,
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": "기존 캐릭터 봄 포즈·무광 도트",
+      "limited": true,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "planned",
+      "demoStock": null,
+      "featured": false,
+      "collectible": true,
+      "components": [],
+      "designBackground": "분홍 문구 배경"
+    },
+    {
+      "id": "SPRING-007",
+      "name": {
+        "ko": "꽃구름 피크닉 매트",
+        "en": null,
+        "ja": null
+      },
+      "description": {
+        "ko": "구름냥·패브릭·방수 하단",
+        "en": null,
+        "ja": null
+      },
+      "category": "seasonal",
+      "season": "spring",
+      "characterId": "CAT-SPRING",
+      "collectionId": "COL-SPRING",
+      "price": 29000,
+      "currency": "KRW",
+      "image": null,
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": "구름냥·패브릭·방수 하단",
+      "limited": true,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "planned",
+      "demoStock": null,
+      "featured": false,
+      "collectible": true,
+      "components": [],
+      "designBackground": "벚꽃 공원"
+    },
+    {
+      "id": "SPRING-008",
+      "name": {
+        "ko": "벚꽃 카페 아크릴 디오라마",
+        "en": null,
+        "ja": null
+      },
+      "description": {
+        "ko": "다층 아크릴·봄 카페",
+        "en": null,
+        "ja": null
+      },
+      "category": "seasonal",
+      "season": "spring",
+      "characterId": "CAT-SPRING",
+      "collectionId": "COL-SPRING",
+      "price": 22000,
+      "currency": "KRW",
+      "image": null,
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": "다층 아크릴·봄 카페",
+      "limited": true,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "planned",
+      "demoStock": null,
+      "featured": false,
+      "collectible": true,
+      "components": [],
+      "designBackground": "카페 외관"
+    },
+    {
+      "id": "SUMMER-001",
+      "name": {
+        "ko": "파도 한 모금 텀블러",
+        "en": null,
+        "ja": null
+      },
+      "description": {
+        "ko": "투명 이중벽·머그냥·파도",
+        "en": null,
+        "ja": null
+      },
+      "category": "seasonal",
+      "season": "summer",
+      "characterId": "CAT-SUMMER",
+      "collectionId": "COL-SUMMER",
+      "price": 23000,
+      "currency": "KRW",
+      "image": null,
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": "투명 이중벽·머그냥·파도",
+      "limited": true,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "planned",
+      "demoStock": null,
+      "featured": false,
+      "collectible": true,
+      "components": [],
+      "designBackground": "푸른 바다"
+    },
+    {
+      "id": "SUMMER-002",
+      "name": {
+        "ko": "튜브냥 쉐이커 키링",
+        "en": null,
+        "ja": null
+      },
+      "description": {
+        "ko": "튜브 고양이·투명 이동 파츠",
+        "en": null,
+        "ja": null
+      },
+      "category": "seasonal",
+      "season": "summer",
+      "characterId": "CAT-SUMMER",
+      "collectionId": "COL-SUMMER",
+      "price": 9000,
+      "currency": "KRW",
+      "image": null,
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": "튜브 고양이·투명 이동 파츠",
+      "limited": true,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "planned",
+      "demoStock": null,
+      "featured": false,
+      "collectible": true,
+      "components": [],
+      "designBackground": "물결"
+    },
+    {
+      "id": "SUMMER-003",
+      "name": {
+        "ko": "하늘냥 미니 선풍기",
+        "en": null,
+        "ja": null
+      },
+      "description": {
+        "ko": "하늘색 본체·고양이 얼굴",
+        "en": null,
+        "ja": null
+      },
+      "category": "seasonal",
+      "season": "summer",
+      "characterId": "CAT-SUMMER",
+      "collectionId": "COL-SUMMER",
+      "price": 25000,
+      "currency": "KRW",
+      "image": null,
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": "하늘색 본체·고양이 얼굴",
+      "limited": true,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "planned",
+      "demoStock": null,
+      "featured": false,
+      "collectible": true,
+      "components": [],
+      "designBackground": "해변"
+    },
+    {
+      "id": "SUMMER-004",
+      "name": {
+        "ko": "블루 소다냥 키캡",
+        "en": null,
+        "ja": null
+      },
+      "description": {
+        "ko": "소다 속 고양이·기포 레진",
+        "en": null,
+        "ja": null
+      },
+      "category": "seasonal",
+      "season": "summer",
+      "characterId": "CAT-SUMMER",
+      "collectionId": "COL-SUMMER",
+      "price": 12000,
+      "currency": "KRW",
+      "image": null,
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": "소다 속 고양이·기포 레진",
+      "limited": true,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "planned",
+      "demoStock": null,
+      "featured": false,
+      "collectible": true,
+      "components": [],
+      "designBackground": "얼음"
+    },
+    {
+      "id": "SUMMER-005",
+      "name": {
+        "ko": "수박 먹는 하트냥 인형",
+        "en": null,
+        "ja": null
+      },
+      "description": {
+        "ko": "흰 극세사·수박 소품",
+        "en": null,
+        "ja": null
+      },
+      "category": "seasonal",
+      "season": "summer",
+      "characterId": "CAT-SUMMER",
+      "collectionId": "COL-SUMMER",
+      "price": 24000,
+      "currency": "KRW",
+      "image": null,
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": "흰 극세사·수박 소품",
+      "limited": true,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "planned",
+      "demoStock": null,
+      "featured": false,
+      "collectible": true,
+      "components": [],
+      "designBackground": "여름 피크닉"
+    },
+    {
+      "id": "SUMMER-006",
+      "name": {
+        "ko": "여름바다 투명 파우치",
+        "en": null,
+        "ja": null
+      },
+      "description": {
+        "ko": "투명 TPU·구름냥·파도",
+        "en": null,
+        "ja": null
+      },
+      "category": "seasonal",
+      "season": "summer",
+      "characterId": "CAT-SUMMER",
+      "collectionId": "COL-SUMMER",
+      "price": 13000,
+      "currency": "KRW",
+      "image": null,
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": "투명 TPU·구름냥·파도",
+      "limited": true,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "planned",
+      "demoStock": null,
+      "featured": false,
+      "collectible": true,
+      "components": [],
+      "designBackground": "모래와 물결"
+    },
+    {
+      "id": "SUMMER-007",
+      "name": {
+        "ko": "구름 파도 비치타월",
+        "en": null,
+        "ja": null
+      },
+      "description": {
+        "ko": "흡수 패브릭·누워냥",
+        "en": null,
+        "ja": null
+      },
+      "category": "seasonal",
+      "season": "summer",
+      "characterId": "CAT-SUMMER",
+      "collectionId": "COL-SUMMER",
+      "price": 22000,
+      "currency": "KRW",
+      "image": null,
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": "흡수 패브릭·누워냥",
+      "limited": true,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "planned",
+      "demoStock": null,
+      "featured": false,
+      "collectible": true,
+      "components": [],
+      "designBackground": "해변"
+    },
+    {
+      "id": "SUMMER-008",
+      "name": {
+        "ko": "여름휴가 아크릴 디오라마",
+        "en": null,
+        "ja": null
+      },
+      "description": {
+        "ko": "다층 투명 아크릴·해변 카페",
+        "en": null,
+        "ja": null
+      },
+      "category": "seasonal",
+      "season": "summer",
+      "characterId": "CAT-SUMMER",
+      "collectionId": "COL-SUMMER",
+      "price": 22000,
+      "currency": "KRW",
+      "image": null,
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": "다층 투명 아크릴·해변 카페",
+      "limited": true,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "planned",
+      "demoStock": null,
+      "featured": false,
+      "collectible": true,
+      "components": [],
+      "designBackground": "바다 전망"
+    },
+    {
+      "id": "AUTUMN-001",
+      "name": {
+        "ko": "단풍 한 모금 머그컵",
+        "en": null,
+        "ja": null
+      },
+      "description": {
+        "ko": "무광 베이지 도자기·하늘색 손잡이",
+        "en": null,
+        "ja": null
+      },
+      "category": "seasonal",
+      "season": "autumn",
+      "characterId": "CAT-AUTUMN",
+      "collectionId": "COL-AUTUMN",
+      "price": 16000,
+      "currency": "KRW",
+      "image": null,
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": "무광 베이지 도자기·하늘색 손잡이",
+      "limited": true,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "planned",
+      "demoStock": null,
+      "featured": false,
+      "collectible": true,
+      "components": [],
+      "designBackground": "원목과 낙엽"
+    },
+    {
+      "id": "AUTUMN-002",
+      "name": {
+        "ko": "낙엽 위 하늘냥 키링",
+        "en": null,
+        "ja": null
+      },
+      "description": {
+        "ko": "누워냥·호박색 아크릴",
+        "en": null,
+        "ja": null
+      },
+      "category": "seasonal",
+      "season": "autumn",
+      "characterId": "CAT-AUTUMN",
+      "collectionId": "COL-AUTUMN",
+      "price": 8000,
+      "currency": "KRW",
+      "image": null,
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": "누워냥·호박색 아크릴",
+      "limited": true,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "planned",
+      "demoStock": null,
+      "featured": false,
+      "collectible": true,
+      "components": [],
+      "designBackground": "단풍 노을"
+    },
+    {
+      "id": "AUTUMN-003",
+      "name": {
+        "ko": "가을 독서 노트",
+        "en": null,
+        "ja": null
+      },
+      "description": {
+        "ko": "독서 고양이·베이지 표지",
+        "en": null,
+        "ja": null
+      },
+      "category": "seasonal",
+      "season": "autumn",
+      "characterId": "CAT-AUTUMN",
+      "collectionId": "COL-AUTUMN",
+      "price": 10000,
+      "currency": "KRW",
+      "image": null,
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": "독서 고양이·베이지 표지",
+      "limited": true,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "planned",
+      "demoStock": null,
+      "featured": false,
+      "collectible": true,
+      "components": [],
+      "designBackground": "책상"
+    },
+    {
+      "id": "AUTUMN-004",
+      "name": {
+        "ko": "단풍냥 키캡",
+        "en": null,
+        "ja": null
+      },
+      "description": {
+        "ko": "단풍잎 누워냥·카라멜 레진",
+        "en": null,
+        "ja": null
+      },
+      "category": "seasonal",
+      "season": "autumn",
+      "characterId": "CAT-AUTUMN",
+      "collectionId": "COL-AUTUMN",
+      "price": 12000,
+      "currency": "KRW",
+      "image": null,
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": "단풍잎 누워냥·카라멜 레진",
+      "limited": true,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "planned",
+      "demoStock": null,
+      "featured": false,
+      "collectible": true,
+      "components": [],
+      "designBackground": "낙엽"
+    },
+    {
+      "id": "AUTUMN-005",
+      "name": {
+        "ko": "노을빛 하늘냥 무드등",
+        "en": null,
+        "ja": null
+      },
+      "description": {
+        "ko": "구름냥·반투명 외장·따뜻한 LED",
+        "en": null,
+        "ja": null
+      },
+      "category": "seasonal",
+      "season": "autumn",
+      "characterId": "CAT-AUTUMN",
+      "collectionId": "COL-AUTUMN",
+      "price": 28000,
+      "currency": "KRW",
+      "image": null,
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": "구름냥·반투명 외장·따뜻한 LED",
+      "limited": true,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "planned",
+      "demoStock": null,
+      "featured": false,
+      "collectible": true,
+      "components": [],
+      "designBackground": "침실"
+    },
+    {
+      "id": "AUTUMN-006",
+      "name": {
+        "ko": "도토리 하트냥 인형",
+        "en": null,
+        "ja": null
+      },
+      "description": {
+        "ko": "도토리·흰 극세사",
+        "en": null,
+        "ja": null
+      },
+      "category": "seasonal",
+      "season": "autumn",
+      "characterId": "CAT-AUTUMN",
+      "collectionId": "COL-AUTUMN",
+      "price": 24000,
+      "currency": "KRW",
+      "image": null,
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": "도토리·흰 극세사",
+      "limited": true,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "planned",
+      "demoStock": null,
+      "featured": false,
+      "collectible": true,
+      "components": [],
+      "designBackground": "니트"
+    },
+    {
+      "id": "AUTUMN-007",
+      "name": {
+        "ko": "가을 카페 자수 파우치",
+        "en": null,
+        "ja": null
+      },
+      "description": {
+        "ko": "머그냥·베이지 캔버스 자수",
+        "en": null,
+        "ja": null
+      },
+      "category": "seasonal",
+      "season": "autumn",
+      "characterId": "CAT-AUTUMN",
+      "collectionId": "COL-AUTUMN",
+      "price": 15000,
+      "currency": "KRW",
+      "image": null,
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": "머그냥·베이지 캔버스 자수",
+      "limited": true,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "planned",
+      "demoStock": null,
+      "featured": false,
+      "collectible": true,
+      "components": [],
+      "designBackground": "원목"
+    },
+    {
+      "id": "AUTUMN-008",
+      "name": {
+        "ko": "노을 카페 아크릴 디오라마",
+        "en": null,
+        "ja": null
+      },
+      "description": {
+        "ko": "다층 아크릴·주황 파츠",
+        "en": null,
+        "ja": null
+      },
+      "category": "seasonal",
+      "season": "autumn",
+      "characterId": "CAT-AUTUMN",
+      "collectionId": "COL-AUTUMN",
+      "price": 22000,
+      "currency": "KRW",
+      "image": null,
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": "다층 아크릴·주황 파츠",
+      "limited": true,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "planned",
+      "demoStock": null,
+      "featured": false,
+      "collectible": true,
+      "components": [],
+      "designBackground": "카페 외관"
+    },
+    {
+      "id": "WINTER-001",
+      "name": {
+        "ko": "눈꽃 한 모금 보온 머그컵",
+        "en": null,
+        "ja": null
+      },
+      "description": {
+        "ko": "목도리 머그냥·이중벽·눈꽃",
+        "en": null,
+        "ja": null
+      },
+      "category": "seasonal",
+      "season": "winter",
+      "characterId": "CAT-WINTER",
+      "collectionId": "COL-WINTER",
+      "price": 18000,
+      "currency": "KRW",
+      "image": null,
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": "목도리 머그냥·이중벽·눈꽃",
+      "limited": true,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "planned",
+      "demoStock": null,
+      "featured": false,
+      "collectible": true,
+      "components": [],
+      "designBackground": "눈 내리는 창가"
+    },
+    {
+      "id": "WINTER-002",
+      "name": {
+        "ko": "목도리냥 인형 키링",
+        "en": null,
+        "ja": null
+      },
+      "description": {
+        "ko": "흰 극세사·하늘색 목도리·실버 고리",
+        "en": null,
+        "ja": null
+      },
+      "category": "seasonal",
+      "season": "winter",
+      "characterId": "CAT-WINTER",
+      "collectionId": "COL-WINTER",
+      "price": 11000,
+      "currency": "KRW",
+      "image": null,
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": "흰 극세사·하늘색 목도리·실버 고리",
+      "limited": true,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "planned",
+      "demoStock": null,
+      "featured": false,
+      "collectible": true,
+      "components": [],
+      "designBackground": "니트와 눈꽃"
+    },
+    {
+      "id": "WINTER-003",
+      "name": {
+        "ko": "포근한 구름 극세사 담요",
+        "en": null,
+        "ja": null
+      },
+      "description": {
+        "ko": "구름냥·하늘색 극세사",
+        "en": null,
+        "ja": null
+      },
+      "category": "seasonal",
+      "season": "winter",
+      "characterId": "CAT-WINTER",
+      "collectionId": "COL-WINTER",
+      "price": 29000,
+      "currency": "KRW",
+      "image": null,
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": "구름냥·하늘색 극세사",
+      "limited": true,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "planned",
+      "demoStock": null,
+      "featured": false,
+      "collectible": true,
+      "components": [],
+      "designBackground": "겨울 소파"
+    },
+    {
+      "id": "WINTER-004",
+      "name": {
+        "ko": "눈꽃냥 키캡",
+        "en": null,
+        "ja": null
+      },
+      "description": {
+        "ko": "눈꽃 누워냥·아이스 블루 레진",
+        "en": null,
+        "ja": null
+      },
+      "category": "seasonal",
+      "season": "winter",
+      "characterId": "CAT-WINTER",
+      "collectionId": "COL-WINTER",
+      "price": 12000,
+      "currency": "KRW",
+      "image": null,
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": "눈꽃 누워냥·아이스 블루 레진",
+      "limited": true,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "planned",
+      "demoStock": null,
+      "featured": false,
+      "collectible": true,
+      "components": [],
+      "designBackground": "얼음 결정"
+    },
+    {
+      "id": "WINTER-005",
+      "name": {
+        "ko": "눈꽃 하늘냥 스노우볼",
+        "en": null,
+        "ja": null
+      },
+      "description": {
+        "ko": "머그냥·투명 구체·하늘색 받침",
+        "en": null,
+        "ja": null
+      },
+      "category": "seasonal",
+      "season": "winter",
+      "characterId": "CAT-WINTER",
+      "collectionId": "COL-WINTER",
+      "price": 32000,
+      "currency": "KRW",
+      "image": null,
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": "머그냥·투명 구체·하늘색 받침",
+      "limited": true,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "planned",
+      "demoStock": null,
+      "featured": false,
+      "collectible": true,
+      "components": [],
+      "designBackground": "겨울 숲"
+    },
+    {
+      "id": "WINTER-006",
+      "name": {
+        "ko": "목도리 하늘냥 인형",
+        "en": null,
+        "ja": null
+      },
+      "description": {
+        "ko": "앉은 고양이·극세사·니트 목도리",
+        "en": null,
+        "ja": null
+      },
+      "category": "seasonal",
+      "season": "winter",
+      "characterId": "CAT-WINTER",
+      "collectionId": "COL-WINTER",
+      "price": 24000,
+      "currency": "KRW",
+      "image": null,
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": "앉은 고양이·극세사·니트 목도리",
+      "limited": true,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "planned",
+      "demoStock": null,
+      "featured": false,
+      "collectible": true,
+      "components": [],
+      "designBackground": "담요와 조명"
+    },
+    {
+      "id": "WINTER-007",
+      "name": {
+        "ko": "별빛 고양이 수면양말 세트",
+        "en": null,
+        "ja": null
+      },
+      "description": {
+        "ko": "누워냥·별빛·보온 패브릭",
+        "en": null,
+        "ja": null
+      },
+      "category": "seasonal",
+      "season": "winter",
+      "characterId": "CAT-WINTER",
+      "collectionId": "COL-WINTER",
+      "price": 13000,
+      "currency": "KRW",
+      "image": null,
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": "누워냥·별빛·보온 패브릭",
+      "limited": true,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "planned",
+      "demoStock": null,
+      "featured": false,
+      "collectible": true,
+      "components": [],
+      "designBackground": "연보라 침구"
+    },
+    {
+      "id": "WINTER-008",
+      "name": {
+        "ko": "겨울 카페 아크릴 디오라마",
+        "en": null,
+        "ja": null
+      },
+      "description": {
+        "ko": "다층 아크릴·눈꽃 조명",
+        "en": null,
+        "ja": null
+      },
+      "category": "seasonal",
+      "season": "winter",
+      "characterId": "CAT-WINTER",
+      "collectionId": "COL-WINTER",
+      "price": 22000,
+      "currency": "KRW",
+      "image": null,
+      "imagePosition": {
+        "x": 50,
+        "y": 50
+      },
+      "material": "다층 아크릴·눈꽃 조명",
+      "limited": true,
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "planned",
+      "demoStock": null,
+      "featured": false,
+      "collectible": true,
+      "components": [],
+      "designBackground": "눈 덮인 카페"
+    }
+  ]
+}

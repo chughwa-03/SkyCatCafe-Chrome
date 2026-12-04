@@ -1,0 +1,355 @@
+TAP version 13
+# PASS: locked opening, denied incorrect/non-admin login, verified admin dashboard, 24 routes, cloud status update, logout clears protected content. Mock DOM only.
+# Subtest: site/tests/admin-ui.test.cjs
+ok 1 - site/tests/admin-ui.test.cjs
+  ---
+  duration_ms: 114.544893
+  type: 'test'
+  ...
+# PASS: EmailJS and cloud submission independently enabled/disabled; duplicate event blocked; no live requests.
+# Subtest: site/tests/cloud-email-integration.test.cjs
+ok 2 - site/tests/cloud-email-integration.test.cjs
+  ---
+  duration_ms: 48.206014
+  type: 'test'
+  ...
+# PASS: disabled/file mode, 4 write-only submissions, duplicate prevention, request failure, wrong password, non-admin rejection, authorized list/update, token refresh, restore and logout. No real requests.
+# Subtest: site/tests/cloud.test.cjs
+ok 3 - site/tests/cloud.test.cjs
+  ---
+  duration_ms: 49.667215
+  type: 'test'
+  ...
+# Subtest: all four pages load the shared components and expose nine close controls
+ok 4 - all four pages load the shared components and expose nine close controls
+  ---
+  duration_ms: 90.503647
+  type: 'test'
+  ...
+# Subtest: label close activates once on Enter or Space and leaves native controls alone
+ok 5 - label close activates once on Enter or Space and leaves native controls alone
+  ---
+  duration_ms: 1.905559
+  type: 'test'
+  ...
+# Subtest: menu descriptions and translations cover all 32 items
+ok 6 - menu descriptions and translations cover all 32 items
+  ---
+  duration_ms: 53.634383
+  type: 'test'
+  ...
+# PASS: unconfigured, all 4 request types, three languages, duplicate and reload protection, reservation revision, rate spacing, privacy allowlist, HTTP error, network failure, local failure, file protocol. No real email sent.
+# Subtest: site/tests/emailjs.test.cjs
+ok 5 - site/tests/emailjs.test.cjs
+  ---
+  duration_ms: 64.990919
+  type: 'test'
+  ...
+# Subtest: exact origin, top frame and fixed command only
+ok 8 - exact origin, top frame and fixed command only
+  ---
+  duration_ms: 3.826817
+  type: 'test'
+  ...
+# Subtest: KST seasonal boundaries including winter year
+ok 9 - KST seasonal boundaries including winter year
+  ---
+  duration_ms: 0.605693
+  type: 'test'
+  ...
+# Subtest: alarm 60 minutes, concurrent initialization, recreation
+ok 10 - alarm 60 minutes, concurrent initialization, recreation
+  ---
+  duration_ms: 1.03125
+  type: 'test'
+  ...
+# Subtest: action destination fixed HTTPS tab
+ok 11 - action destination fixed HTTPS tab
+  ---
+  duration_ms: 1.137031
+  type: 'test'
+  ...
+# Subtest: first baseline and opt-out
+ok 12 - first baseline and opt-out
+  ---
+  duration_ms: 1.873505
+  type: 'test'
+  ...
+# Subtest: opt-in season transition exactly one across restart/concurrent check
+ok 13 - opt-in season transition exactly one across restart/concurrent check
+  ---
+  duration_ms: 2.154269
+  type: 'test'
+  ...
+# Subtest: clock rollback does not roll season baseline backwards
+ok 14 - clock rollback does not roll season baseline backwards
+  ---
+  duration_ms: 0.899145
+  type: 'test'
+  ...
+# Subtest: denied permission and duplicate suppression
+ok 15 - denied permission and duplicate suppression
+  ---
+  duration_ms: 2.119515
+  type: 'test'
+  ...
+# Subtest: explicit test notification marked test and throttled across restart
+ok 16 - explicit test notification marked test and throttled across restart
+  ---
+  duration_ms: 1.216752
+  type: 'test'
+  ...
+# Subtest: one-shot alarm registration and real handler path
+ok 17 - one-shot alarm registration and real handler path
+  ---
+  duration_ms: 1.239002
+  type: 'test'
+  ...
+# Subtest: health distinguishes failure and settings survive restart
+ok 18 - health distinguishes failure and settings survive restart
+  ---
+  duration_ms: 0.820689
+  type: 'test'
+  ...
+# Subtest: legacy without extension
+ok 19 - legacy without extension
+  ---
+  duration_ms: 41.781334
+  type: 'test'
+  ...
+# Subtest: live two published dates and original KRW
+ok 20 - live two published dates and original KRW
+  ---
+  duration_ms: 3.099407
+  type: 'test'
+  ...
+# Subtest: invalid data and backwards date do not overwrite
+ok 21 - invalid data and backwards date do not overwrite
+  ---
+  duration_ms: 4.834635
+  type: 'test'
+  ...
+# Subtest: expired cache rejected
+ok 22 - expired cache rejected
+  ---
+  duration_ms: 2.821961
+  type: 'test'
+  ...
+# Subtest: KRW only and budget units match
+ok 23 - KRW only and budget units match
+  ---
+  duration_ms: 2.543978
+  type: 'test'
+  ...
+# Subtest: valid cache explicitly labelled
+ok 24 - valid cache explicitly labelled
+  ---
+  duration_ms: 2.34748
+  type: 'test'
+  ...
+# Subtest: public site ignores DEV bridge
+ok 25 - public site ignores DEV bridge
+  ---
+  duration_ms: 1.465293
+  type: 'test'
+  ...
+# Subtest: HTTPS DEV bridge accepts exact project pages and preserves KRW
+ok 26 - HTTPS DEV bridge accepts exact project pages and preserves KRW
+  ---
+  duration_ms: 10.324293
+  type: 'test'
+  ...
+# Subtest: official and other projects ignore DEV bridge
+ok 27 - official and other projects ignore DEV bridge
+  ---
+  duration_ms: 6.879458
+  type: 'test'
+  ...
+# Subtest: valid two currencies and KRW conversion
+ok 28 - valid two currencies and KRW conversion
+  ---
+  duration_ms: 2.714014
+  type: 'test'
+  ...
+# Subtest: reject missing, duplicate, wrong base, zero, string, impossible/future/old date
+ok 29 - reject missing, duplicate, wrong base, zero, string, impossible/future/old date
+  ---
+  duration_ms: 3.459674
+  type: 'test'
+  ...
+# Subtest: fetch, store, 24h cache, and duplicate concurrent call
+ok 30 - fetch, store, 24h cache, and duplicate concurrent call
+  ---
+  duration_ms: 1.645051
+  type: 'test'
+  ...
+# Subtest: failed API retries twice and falls back to valid cache
+ok 31 - failed API retries twice and falls back to valid cache
+  ---
+  duration_ms: 4.127855
+  type: 'test'
+  ...
+# Subtest: expired cache -> KRW only
+ok 32 - expired cache -> KRW only
+  ---
+  duration_ms: 1.447894
+  type: 'test'
+  ...
+# Subtest: malformed new data does not overwrite cache
+ok 33 - malformed new data does not overwrite cache
+  ---
+  duration_ms: 1.485451
+  type: 'test'
+  ...
+# Subtest: HTTP 404 does not retry
+ok 34 - HTTP 404 does not retry
+  ---
+  duration_ms: 0.668723
+  type: 'test'
+  ...
+# Subtest: manual refresh cooldown
+ok 35 - manual refresh cooldown
+  ---
+  duration_ms: 0.52488
+  type: 'test'
+  ...
+# Subtest: Pages HTTPS project path requests only the ten JSON files
+ok 36 - Pages HTTPS project path requests only the ten JSON files
+  ---
+  duration_ms: 46.145435
+  type: 'test'
+  ...
+# Subtest: manifest exact project scope, no localhost host permission, admin and other projects rejected
+ok 37 - manifest exact project scope, no localhost host permission, admin and other projects rejected
+  ---
+  duration_ms: 1.218176
+  type: 'test'
+  ...
+# Subtest: shared DEV locale survives new page contexts without touching existing LIVE keys
+ok 38 - shared DEV locale survives new page contexts without touching existing LIVE keys
+  ---
+  duration_ms: 12.521049
+  type: 'test'
+  ...
+# Subtest: ten JSON files, all nine hashes and correct counts
+ok 39 - ten JSON files, all nine hashes and correct counts
+  ---
+  duration_ms: 12.112465
+  type: 'test'
+  ...
+# Subtest: all original image paths resolve; no invented seasonal assets
+ok 40 - all original image paths resolve; no invented seasonal assets
+  ---
+  duration_ms: 6.74643
+  type: 'test'
+  ...
+# Subtest: existing canonical KRW values and IDs unchanged
+ok 41 - existing canonical KRW values and IDs unchanged
+  ---
+  duration_ms: 10.023152
+  type: 'test'
+  ...
+# Subtest: hash mismatch rejected
+ok 42 - hash mismatch rejected
+  ---
+  duration_ms: 2.597177
+  type: 'test'
+  ...
+# Subtest: duplicate IDs rejected even after rehash
+ok 43 - duplicate IDs rejected even after rehash
+  ---
+  duration_ms: 3.941289
+  type: 'test'
+  ...
+# Subtest: bad price and translation rejected after rehash
+ok 44 - bad price and translation rejected after rehash
+  ---
+  duration_ms: 8.160005
+  type: 'test'
+  ...
+# Subtest: invalid reference rejected
+ok 45 - invalid reference rejected
+  ---
+  duration_ms: 3.45746
+  type: 'test'
+  ...
+# Subtest: mixed version rejected
+ok 46 - mixed version rejected
+  ---
+  duration_ms: 2.351574
+  type: 'test'
+  ...
+# Subtest: unapproved draft activation rejected
+ok 47 - unapproved draft activation rejected
+  ---
+  duration_ms: 9.682268
+  type: 'test'
+  ...
+# Subtest: daily game policy protected
+ok 48 - daily game policy protected
+  ---
+  duration_ms: 8.335481
+  type: 'test'
+  ...
+# Subtest: first fetch atomic, concurrent calls deduplicated, repeat version cached
+ok 49 - first fetch atomic, concurrent calls deduplicated, repeat version cached
+  ---
+  duration_ms: 28.745644
+  type: 'test'
+  ...
+# Subtest: reader restart preserves verified snapshot; no API overwrite on 404
+ok 50 - reader restart preserves verified snapshot; no API overwrite on 404
+  ---
+  duration_ms: 18.636688
+  type: 'test'
+  ...
+# Subtest: first failure baseline; corrupt cache not accepted
+ok 51 - first failure baseline; corrupt cache not accepted
+  ---
+  duration_ms: 0.498096
+  type: 'test'
+  ...
+# Subtest: new version activates only after all files and final manifest match
+ok 52 - new version activates only after all files and final manifest match
+  ---
+  duration_ms: 29.117876
+  type: 'test'
+  ...
+# Subtest: same version changed bytes rejected
+ok 53 - same version changed bytes rejected
+  ---
+  duration_ms: 8.782361
+  type: 'test'
+  ...
+# Subtest: storage failure preserves previous active snapshot
+ok 54 - storage failure preserves previous active snapshot
+  ---
+  duration_ms: 26.344748
+  type: 'test'
+  ...
+# Subtest: manifest changes during download block activation
+ok 55 - manifest changes during download block activation
+  ---
+  duration_ms: 10.346789
+  type: 'test'
+  ...
+# Subtest: actual loopback HTTP GET serves all files and validates snapshot
+ok 56 - actual loopback HTTP GET serves all files and validates snapshot
+  ---
+  duration_ms: 70.371459
+  type: 'test'
+  ...
+1..56
+# tests 56
+# suites 0
+# pass 56
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 709.232622
+
+Additional deployment checks:
+PAGES_READY: 131 static files; version 0.4.1; 10 JSON, 9 hashes validated; admin/email/cloud config disabled.
+GitHub Pages URL browser smoke test: BLOCKED (ERR_BLOCKED_BY_ADMINISTRATOR in container Chromium; no live deploy performed).
+User Chrome / GitHub Actions / actual HTTPS Frankfurter: NOT TESTED.

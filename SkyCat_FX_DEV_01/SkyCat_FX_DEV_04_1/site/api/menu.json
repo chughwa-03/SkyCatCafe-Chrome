@@ -1,0 +1,952 @@
+{
+  "schemaVersion": "1.0",
+  "dataVersion": "0.4.1",
+  "updatedAt": "2026-12-04T04:38:30+00:00",
+  "items": [
+    {
+      "id": "0",
+      "name": {
+        "ko": "아이스 아메리카노",
+        "en": "Iced Americano",
+        "ja": "アイスアメリカーノ"
+      },
+      "description": {
+        "ko": "깔끔한 에스프레소를 얼음과 함께.",
+        "en": "Espresso served over ice.",
+        "ja": "氷を入れたすっきりしたエスプレッソ。"
+      },
+      "category": "coffee",
+      "season": "common",
+      "price": 4500,
+      "currency": "KRW",
+      "image": "assets/api-original/menu-0.webp",
+      "options": {
+        "shot": true,
+        "milk": false,
+        "ice": true,
+        "sugar": false
+      },
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "featured": false
+    },
+    {
+      "id": "1",
+      "name": {
+        "ko": "카페라떼",
+        "en": "Cafe Latte",
+        "ja": "カフェラテ"
+      },
+      "description": {
+        "ko": "에스프레소와 우유의 부드러운 조합.",
+        "en": "Espresso with smooth milk.",
+        "ja": "エスプレッソとミルクのまろやかな組み合わせ。"
+      },
+      "category": "coffee",
+      "season": "common",
+      "price": 5000,
+      "currency": "KRW",
+      "image": "assets/api-original/menu-1.webp",
+      "options": {
+        "shot": true,
+        "milk": true,
+        "ice": false,
+        "sugar": false
+      },
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "featured": false
+    },
+    {
+      "id": "2",
+      "name": {
+        "ko": "바닐라라떼",
+        "en": "Vanilla Latte",
+        "ja": "バニララテ"
+      },
+      "description": {
+        "ko": "바닐라 향을 더한 달콤한 라떼.",
+        "en": "A sweet vanilla latte.",
+        "ja": "バニラ香る甘いラテ。"
+      },
+      "category": "coffee",
+      "season": "common",
+      "price": 5800,
+      "currency": "KRW",
+      "image": "assets/api-original/menu-2.svg",
+      "options": {
+        "shot": true,
+        "milk": true,
+        "ice": false,
+        "sugar": true
+      },
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "featured": false
+    },
+    {
+      "id": "3",
+      "name": {
+        "ko": "카라멜 마끼아또",
+        "en": "Caramel Macchiato",
+        "ja": "キャラメルマキアート"
+      },
+      "description": {
+        "ko": "카라멜 풍미가 감도는 마끼아또.",
+        "en": "Macchiato with caramel flavor.",
+        "ja": "キャラメル風味のマキアート。"
+      },
+      "category": "coffee",
+      "season": "common",
+      "price": 6300,
+      "currency": "KRW",
+      "image": "assets/api-original/menu-3.svg",
+      "options": {
+        "shot": true,
+        "milk": true,
+        "ice": false,
+        "sugar": true
+      },
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "featured": false
+    },
+    {
+      "id": "4",
+      "name": {
+        "ko": "구름 라떼",
+        "en": "Cloud Latte",
+        "ja": "雲ラテ"
+      },
+      "description": {
+        "ko": "구름을 모티브로 한 시그니처 라떼.",
+        "en": "A cloud-inspired signature latte.",
+        "ja": "雲をモチーフにしたシグネチャーラテ。"
+      },
+      "category": "coffee",
+      "season": "common",
+      "price": 6500,
+      "currency": "KRW",
+      "image": "assets/api-original/menu-4.svg",
+      "options": {
+        "shot": true,
+        "milk": true,
+        "ice": true,
+        "sugar": true
+      },
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "featured": true
+    },
+    {
+      "id": "5",
+      "name": {
+        "ko": "하늘 고양이 라떼",
+        "en": "Sky Cat Latte",
+        "ja": "空猫ラテ"
+      },
+      "description": {
+        "ko": "하늘고양이 카페의 대표 라떼.",
+        "en": "The signature Sky Cat latte.",
+        "ja": "空猫カフェの看板ラテ。"
+      },
+      "category": "coffee",
+      "season": "common",
+      "price": 6800,
+      "currency": "KRW",
+      "image": "assets/api-original/menu-5.svg",
+      "options": {
+        "shot": true,
+        "milk": true,
+        "ice": true,
+        "sugar": true
+      },
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "featured": true
+    },
+    {
+      "id": "6",
+      "name": {
+        "ko": "허니 크림 라떼",
+        "en": "Honey Cream Latte",
+        "ja": "ハニークリームラテ"
+      },
+      "description": {
+        "ko": "꿀과 크림의 달콤한 라떼.",
+        "en": "Latte with honey and cream.",
+        "ja": "はちみつとクリームのラテ。"
+      },
+      "category": "coffee",
+      "season": "common",
+      "price": 6700,
+      "currency": "KRW",
+      "image": "assets/api-original/menu-6.svg",
+      "options": {
+        "shot": true,
+        "milk": true,
+        "ice": true,
+        "sugar": true
+      },
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "featured": true
+    },
+    {
+      "id": "7",
+      "name": {
+        "ko": "블루 밀크티",
+        "en": "Blue Milk Tea",
+        "ja": "ブルーミルクティー"
+      },
+      "description": {
+        "ko": "하늘빛을 담은 밀크티.",
+        "en": "Sky-blue milk tea.",
+        "ja": "空色のミルクティー。"
+      },
+      "category": "coffee",
+      "season": "common",
+      "price": 6200,
+      "currency": "KRW",
+      "image": "assets/api-original/menu-7.svg",
+      "options": {
+        "shot": false,
+        "milk": true,
+        "ice": true,
+        "sugar": true
+      },
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "featured": true
+    },
+    {
+      "id": "8",
+      "name": {
+        "ko": "콜드브루",
+        "en": "Cold Brew",
+        "ja": "コールドブリュー"
+      },
+      "description": {
+        "ko": "저온 추출한 깔끔한 커피.",
+        "en": "Smooth cold-extracted coffee.",
+        "ja": "低温抽出のすっきりしたコーヒー。"
+      },
+      "category": "coffee",
+      "season": "common",
+      "price": 5200,
+      "currency": "KRW",
+      "image": "assets/api-original/menu-8.svg",
+      "options": {
+        "shot": true,
+        "milk": false,
+        "ice": true,
+        "sugar": false
+      },
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "featured": false
+    },
+    {
+      "id": "9",
+      "name": {
+        "ko": "바닐라 크림 콜드브루",
+        "en": "Vanilla Cream Cold Brew",
+        "ja": "バニラクリームコールドブリュー"
+      },
+      "description": {
+        "ko": "바닐라 크림을 곁들인 콜드브루.",
+        "en": "Cold brew with vanilla cream.",
+        "ja": "バニラクリームを添えたコールドブリュー。"
+      },
+      "category": "coffee",
+      "season": "common",
+      "price": 6300,
+      "currency": "KRW",
+      "image": "assets/api-original/menu-9.svg",
+      "options": {
+        "shot": true,
+        "milk": true,
+        "ice": true,
+        "sugar": true
+      },
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "featured": false
+    },
+    {
+      "id": "10",
+      "name": {
+        "ko": "디카페인 콜드브루",
+        "en": "Decaf Cold Brew",
+        "ja": "デカフェコールドブリュー"
+      },
+      "description": {
+        "ko": "카페인 부담을 줄인 콜드브루.",
+        "en": "Decaffeinated cold brew.",
+        "ja": "デカフェのコールドブリュー。"
+      },
+      "category": "coffee",
+      "season": "common",
+      "price": 5500,
+      "currency": "KRW",
+      "image": "assets/api-original/menu-10.svg",
+      "options": {
+        "shot": false,
+        "milk": false,
+        "ice": true,
+        "sugar": false
+      },
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "featured": false
+    },
+    {
+      "id": "11",
+      "name": {
+        "ko": "연유 콜드브루",
+        "en": "Condensed Milk Cold Brew",
+        "ja": "練乳コールドブリュー"
+      },
+      "description": {
+        "ko": "연유의 달콤함을 더한 콜드브루.",
+        "en": "Cold brew with condensed milk.",
+        "ja": "練乳入りのコールドブリュー。"
+      },
+      "category": "coffee",
+      "season": "common",
+      "price": 6500,
+      "currency": "KRW",
+      "image": "assets/api-original/menu-11.svg",
+      "options": {
+        "shot": true,
+        "milk": true,
+        "ice": true,
+        "sugar": true
+      },
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "featured": false
+    },
+    {
+      "id": "12",
+      "name": {
+        "ko": "말차 라떼",
+        "en": "Matcha Latte",
+        "ja": "抹茶ラテ"
+      },
+      "description": {
+        "ko": "말차와 우유의 조합.",
+        "en": "Matcha with milk.",
+        "ja": "抹茶とミルクの組み合わせ。"
+      },
+      "category": "drink",
+      "season": "common",
+      "price": 6000,
+      "currency": "KRW",
+      "image": "assets/api-original/menu-12.svg",
+      "options": {
+        "shot": false,
+        "milk": true,
+        "ice": false,
+        "sugar": true
+      },
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "featured": false
+    },
+    {
+      "id": "13",
+      "name": {
+        "ko": "초코 라떼",
+        "en": "Chocolate Latte",
+        "ja": "チョコラテ"
+      },
+      "description": {
+        "ko": "진한 초콜릿 풍미의 라떼.",
+        "en": "Rich chocolate latte.",
+        "ja": "濃厚なチョコレートラテ。"
+      },
+      "category": "drink",
+      "season": "common",
+      "price": 5800,
+      "currency": "KRW",
+      "image": "assets/api-original/menu-13.svg",
+      "options": {
+        "shot": false,
+        "milk": true,
+        "ice": false,
+        "sugar": true
+      },
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "featured": false
+    },
+    {
+      "id": "14",
+      "name": {
+        "ko": "딸기 라떼",
+        "en": "Strawberry Latte",
+        "ja": "苺ラテ"
+      },
+      "description": {
+        "ko": "딸기의 달콤한 맛을 담은 라떼.",
+        "en": "Sweet strawberry latte.",
+        "ja": "苺の甘さを楽しむラテ。"
+      },
+      "category": "drink",
+      "season": "common",
+      "price": 6300,
+      "currency": "KRW",
+      "image": "assets/api-original/menu-14.svg",
+      "options": {
+        "shot": false,
+        "milk": true,
+        "ice": false,
+        "sugar": true
+      },
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "featured": false
+    },
+    {
+      "id": "15",
+      "name": {
+        "ko": "고구마 라떼",
+        "en": "Sweet Potato Latte",
+        "ja": "さつまいもラテ"
+      },
+      "description": {
+        "ko": "고구마의 부드러운 단맛.",
+        "en": "Mellow sweet potato latte.",
+        "ja": "さつまいものやさしい甘さ。"
+      },
+      "category": "drink",
+      "season": "common",
+      "price": 5800,
+      "currency": "KRW",
+      "image": "assets/api-original/menu-15.svg",
+      "options": {
+        "shot": false,
+        "milk": true,
+        "ice": false,
+        "sugar": true
+      },
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "featured": false
+    },
+    {
+      "id": "16",
+      "name": {
+        "ko": "얼그레이 티",
+        "en": "Earl Grey Tea",
+        "ja": "アールグレイティー"
+      },
+      "description": {
+        "ko": "베르가못 향이 감도는 홍차.",
+        "en": "Black tea scented with bergamot.",
+        "ja": "ベルガモット香る紅茶。"
+      },
+      "category": "drink",
+      "season": "common",
+      "price": 5000,
+      "currency": "KRW",
+      "image": "assets/api-original/menu-16.svg",
+      "options": {
+        "shot": false,
+        "milk": false,
+        "ice": false,
+        "sugar": false
+      },
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "featured": false
+    },
+    {
+      "id": "17",
+      "name": {
+        "ko": "캐모마일 티",
+        "en": "Chamomile Tea",
+        "ja": "カモミールティー"
+      },
+      "description": {
+        "ko": "은은한 꽃 향의 허브티.",
+        "en": "Herbal tea with a light floral aroma.",
+        "ja": "ほのかな花の香りのハーブティー。"
+      },
+      "category": "drink",
+      "season": "common",
+      "price": 5000,
+      "currency": "KRW",
+      "image": "assets/api-original/menu-17.svg",
+      "options": {
+        "shot": false,
+        "milk": false,
+        "ice": false,
+        "sugar": false
+      },
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "featured": false
+    },
+    {
+      "id": "18",
+      "name": {
+        "ko": "유자차",
+        "en": "Yuzu Tea",
+        "ja": "柚子茶"
+      },
+      "description": {
+        "ko": "유자의 향과 새콤달콤한 맛.",
+        "en": "Fragrant sweet-tart yuzu tea.",
+        "ja": "柚子の香りと甘酸っぱさ。"
+      },
+      "category": "drink",
+      "season": "common",
+      "price": 5500,
+      "currency": "KRW",
+      "image": "assets/api-original/menu-18.svg",
+      "options": {
+        "shot": false,
+        "milk": false,
+        "ice": false,
+        "sugar": true
+      },
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "featured": false
+    },
+    {
+      "id": "19",
+      "name": {
+        "ko": "복숭아 아이스티",
+        "en": "Peach Iced Tea",
+        "ja": "ピーチアイスティー"
+      },
+      "description": {
+        "ko": "복숭아 향이 감도는 아이스티.",
+        "en": "Peach-flavored iced tea.",
+        "ja": "桃の香りのアイスティー。"
+      },
+      "category": "drink",
+      "season": "common",
+      "price": 5300,
+      "currency": "KRW",
+      "image": "assets/api-original/menu-19.svg",
+      "options": {
+        "shot": false,
+        "milk": false,
+        "ice": true,
+        "sugar": true
+      },
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "featured": false
+    },
+    {
+      "id": "20",
+      "name": {
+        "ko": "레몬 에이드",
+        "en": "Lemon Ade",
+        "ja": "レモンエード"
+      },
+      "description": {
+        "ko": "레몬의 상큼함을 담은 탄산 음료.",
+        "en": "Refreshing sparkling lemon drink.",
+        "ja": "レモンが爽やかな炭酸ドリンク。"
+      },
+      "category": "drink",
+      "season": "common",
+      "price": 6200,
+      "currency": "KRW",
+      "image": "assets/api-original/menu-20.svg",
+      "options": {
+        "shot": false,
+        "milk": false,
+        "ice": true,
+        "sugar": true
+      },
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "featured": false
+    },
+    {
+      "id": "21",
+      "name": {
+        "ko": "블루 소다 에이드",
+        "en": "Blue Soda Ade",
+        "ja": "ブルーソーダエード"
+      },
+      "description": {
+        "ko": "하늘색의 청량한 소다 에이드.",
+        "en": "Refreshing sky-blue soda.",
+        "ja": "空色の爽やかなソーダ。"
+      },
+      "category": "drink",
+      "season": "common",
+      "price": 6500,
+      "currency": "KRW",
+      "image": "assets/api-original/menu-21.svg",
+      "options": {
+        "shot": false,
+        "milk": false,
+        "ice": true,
+        "sugar": true
+      },
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "featured": true
+    },
+    {
+      "id": "22",
+      "name": {
+        "ko": "자몽 에이드",
+        "en": "Grapefruit Ade",
+        "ja": "グレープフルーツエード"
+      },
+      "description": {
+        "ko": "자몽의 쌉쌀하고 상큼한 맛.",
+        "en": "Bright, lightly bitter grapefruit ade.",
+        "ja": "ほろ苦く爽やかなグレープフルーツエード。"
+      },
+      "category": "drink",
+      "season": "common",
+      "price": 6500,
+      "currency": "KRW",
+      "image": "assets/api-original/menu-22.svg",
+      "options": {
+        "shot": false,
+        "milk": false,
+        "ice": true,
+        "sugar": true
+      },
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "featured": false
+    },
+    {
+      "id": "23",
+      "name": {
+        "ko": "딸기 요거트 스무디",
+        "en": "Strawberry Yogurt Smoothie",
+        "ja": "苺ヨーグルトスムージー"
+      },
+      "description": {
+        "ko": "딸기와 요거트를 섞은 스무디.",
+        "en": "Strawberry and yogurt smoothie.",
+        "ja": "苺とヨーグルトのスムージー。"
+      },
+      "category": "drink",
+      "season": "common",
+      "price": 6800,
+      "currency": "KRW",
+      "image": "assets/api-original/menu-23.svg",
+      "options": {
+        "shot": false,
+        "milk": false,
+        "ice": false,
+        "sugar": false
+      },
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "featured": false
+    },
+    {
+      "id": "24",
+      "name": {
+        "ko": "딸기 생크림 케이크",
+        "en": "Strawberry Cream Cake",
+        "ja": "苺生クリームケーキ"
+      },
+      "description": {
+        "ko": "딸기와 생크림을 곁들인 케이크.",
+        "en": "Cake with strawberries and whipped cream.",
+        "ja": "苺と生クリームのケーキ。"
+      },
+      "category": "dessert",
+      "season": "common",
+      "price": 6500,
+      "currency": "KRW",
+      "image": "assets/api-original/menu-24.webp",
+      "options": {
+        "shot": false,
+        "milk": false,
+        "ice": false,
+        "sugar": false
+      },
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "featured": true
+    },
+    {
+      "id": "25",
+      "name": {
+        "ko": "블루베리 치즈케이크",
+        "en": "Blueberry Cheesecake",
+        "ja": "ブルーベリーチーズケーキ"
+      },
+      "description": {
+        "ko": "블루베리와 치즈의 조화.",
+        "en": "Cheesecake with blueberries.",
+        "ja": "ブルーベリーのチーズケーキ。"
+      },
+      "category": "dessert",
+      "season": "common",
+      "price": 7500,
+      "currency": "KRW",
+      "image": "assets/api-original/menu-25.svg",
+      "options": {
+        "shot": false,
+        "milk": false,
+        "ice": false,
+        "sugar": false
+      },
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "featured": false
+    },
+    {
+      "id": "26",
+      "name": {
+        "ko": "초코 가나슈 케이크",
+        "en": "Chocolate Ganache Cake",
+        "ja": "チョコガナッシュケーキ"
+      },
+      "description": {
+        "ko": "초콜릿 가나슈를 더한 케이크.",
+        "en": "Cake with chocolate ganache.",
+        "ja": "チョコガナッシュのケーキ。"
+      },
+      "category": "dessert",
+      "season": "common",
+      "price": 7200,
+      "currency": "KRW",
+      "image": "assets/api-original/menu-26.svg",
+      "options": {
+        "shot": false,
+        "milk": false,
+        "ice": false,
+        "sugar": false
+      },
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "featured": false
+    },
+    {
+      "id": "27",
+      "name": {
+        "ko": "구름 마카롱",
+        "en": "Cloud Macaron",
+        "ja": "雲マカロン"
+      },
+      "description": {
+        "ko": "구름 모양의 마카롱.",
+        "en": "Cloud-shaped macaron.",
+        "ja": "雲モチーフのマカロン。"
+      },
+      "category": "dessert",
+      "season": "common",
+      "price": 5200,
+      "currency": "KRW",
+      "image": "assets/api-original/menu-27.svg",
+      "options": {
+        "shot": false,
+        "milk": false,
+        "ice": false,
+        "sugar": false
+      },
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "featured": false
+    },
+    {
+      "id": "28",
+      "name": {
+        "ko": "버터 크루아상",
+        "en": "Butter Croissant",
+        "ja": "バタークロワッサン"
+      },
+      "description": {
+        "ko": "버터 풍미의 크루아상.",
+        "en": "Buttery croissant.",
+        "ja": "バター香るクロワッサン。"
+      },
+      "category": "dessert",
+      "season": "common",
+      "price": 4200,
+      "currency": "KRW",
+      "image": "assets/api-original/menu-28.svg",
+      "options": {
+        "shot": false,
+        "milk": false,
+        "ice": false,
+        "sugar": false
+      },
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "featured": false
+    },
+    {
+      "id": "29",
+      "name": {
+        "ko": "플레인 스콘",
+        "en": "Plain Scone",
+        "ja": "プレーンスコーン"
+      },
+      "description": {
+        "ko": "담백한 기본 스콘.",
+        "en": "Classic plain scone.",
+        "ja": "シンプルなプレーンスコーン。"
+      },
+      "category": "dessert",
+      "season": "common",
+      "price": 3800,
+      "currency": "KRW",
+      "image": "assets/api-original/menu-29.svg",
+      "options": {
+        "shot": false,
+        "milk": false,
+        "ice": false,
+        "sugar": false
+      },
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "featured": false
+    },
+    {
+      "id": "30",
+      "name": {
+        "ko": "고양이 쿠키 세트",
+        "en": "Cat Cookie Set",
+        "ja": "猫クッキーセット"
+      },
+      "description": {
+        "ko": "고양이를 모티브로 한 쿠키 세트.",
+        "en": "Cat-themed cookie set.",
+        "ja": "猫モチーフのクッキーセット。"
+      },
+      "category": "dessert",
+      "season": "common",
+      "price": 4800,
+      "currency": "KRW",
+      "image": "assets/api-original/menu-30.svg",
+      "options": {
+        "shot": false,
+        "milk": false,
+        "ice": false,
+        "sugar": false
+      },
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "featured": false
+    },
+    {
+      "id": "31",
+      "name": {
+        "ko": "햄치즈 샌드위치",
+        "en": "Ham & Cheese Sandwich",
+        "ja": "ハムチーズサンド"
+      },
+      "description": {
+        "ko": "햄과 치즈가 들어간 샌드위치.",
+        "en": "Ham and cheese sandwich.",
+        "ja": "ハムとチーズのサンドイッチ。"
+      },
+      "category": "dessert",
+      "season": "common",
+      "price": 6900,
+      "currency": "KRW",
+      "image": "assets/api-original/menu-31.svg",
+      "options": {
+        "shot": false,
+        "milk": false,
+        "ice": false,
+        "sugar": false
+      },
+      "availableFrom": null,
+      "availableUntil": null,
+      "status": "active",
+      "featured": false
+    }
+  ],
+  "sets": [
+    {
+      "id": "b1",
+      "name": {
+        "ko": "구름 산책 세트",
+        "en": "Cloud walk set",
+        "ja": "雲のお散歩セット"
+      },
+      "menuIds": [
+        "0",
+        "30"
+      ],
+      "discountKRW": 700,
+      "status": "active"
+    },
+    {
+      "id": "b2",
+      "name": {
+        "ko": "포근한 아침 세트",
+        "en": "Cozy morning set",
+        "ja": "ほっこり朝セット"
+      },
+      "menuIds": [
+        "1",
+        "28"
+      ],
+      "discountKRW": 900,
+      "status": "active"
+    },
+    {
+      "id": "b3",
+      "name": {
+        "ko": "하늘고양이 시그니처 세트",
+        "en": "Sky Cat signature set",
+        "ja": "空猫シグネチャーセット"
+      },
+      "menuIds": [
+        "5",
+        "24"
+      ],
+      "discountKRW": 1200,
+      "status": "active"
+    }
+  ],
+  "optionPricingKRW": {
+    "shot": 500,
+    "oat": 700,
+    "soy": 500
+  }
+}

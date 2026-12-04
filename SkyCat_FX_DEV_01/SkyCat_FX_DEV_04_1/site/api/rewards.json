@@ -1,0 +1,1814 @@
+{
+  "schemaVersion": "1.0",
+  "dataVersion": "0.4.1",
+  "updatedAt": "2026-12-04T04:38:30+00:00",
+  "items": [
+    {
+      "id": "BADGE-FIRST",
+      "type": "collection",
+      "name": {
+        "ko": "첫 만남",
+        "en": null,
+        "ja": null
+      },
+      "description": {
+        "ko": "첫 만남",
+        "en": null,
+        "ja": null
+      },
+      "condition": "uniqueGoods",
+      "requiredCount": 1,
+      "collectionId": null,
+      "badgeImage": null,
+      "rewardType": "digitalBadge",
+      "enabled": false,
+      "status": "planned"
+    },
+    {
+      "id": "BADGE-SEASON-VISIT",
+      "type": "collection",
+      "name": {
+        "ko": "시즌 방문자",
+        "en": null,
+        "ja": null
+      },
+      "description": {
+        "ko": "시즌 방문자",
+        "en": null,
+        "ja": null
+      },
+      "condition": "sameSeasonGoods",
+      "requiredCount": 4,
+      "collectionId": null,
+      "badgeImage": null,
+      "rewardType": "digitalBadge",
+      "enabled": false,
+      "status": "planned"
+    },
+    {
+      "id": "BADGE-SPRING",
+      "type": "collection",
+      "name": {
+        "ko": "봄 마스터",
+        "en": null,
+        "ja": null
+      },
+      "description": {
+        "ko": "봄 마스터",
+        "en": null,
+        "ja": null
+      },
+      "condition": "collection",
+      "requiredCount": 8,
+      "collectionId": "COL-SPRING",
+      "badgeImage": null,
+      "rewardType": "digitalBadge",
+      "enabled": false,
+      "status": "planned"
+    },
+    {
+      "id": "BADGE-SUMMER",
+      "type": "collection",
+      "name": {
+        "ko": "여름 마스터",
+        "en": null,
+        "ja": null
+      },
+      "description": {
+        "ko": "여름 마스터",
+        "en": null,
+        "ja": null
+      },
+      "condition": "collection",
+      "requiredCount": 8,
+      "collectionId": "COL-SUMMER",
+      "badgeImage": null,
+      "rewardType": "digitalBadge",
+      "enabled": false,
+      "status": "planned"
+    },
+    {
+      "id": "BADGE-AUTUMN",
+      "type": "collection",
+      "name": {
+        "ko": "가을 마스터",
+        "en": null,
+        "ja": null
+      },
+      "description": {
+        "ko": "가을 마스터",
+        "en": null,
+        "ja": null
+      },
+      "condition": "collection",
+      "requiredCount": 8,
+      "collectionId": "COL-AUTUMN",
+      "badgeImage": null,
+      "rewardType": "digitalBadge",
+      "enabled": false,
+      "status": "planned"
+    },
+    {
+      "id": "BADGE-WINTER",
+      "type": "collection",
+      "name": {
+        "ko": "겨울 마스터",
+        "en": null,
+        "ja": null
+      },
+      "description": {
+        "ko": "겨울 마스터",
+        "en": null,
+        "ja": null
+      },
+      "condition": "collection",
+      "requiredCount": 8,
+      "collectionId": "COL-WINTER",
+      "badgeImage": null,
+      "rewardType": "digitalBadge",
+      "enabled": false,
+      "status": "planned"
+    },
+    {
+      "id": "BADGE-SEASONS",
+      "type": "collection",
+      "name": {
+        "ko": "사계절 마스터",
+        "en": null,
+        "ja": null
+      },
+      "description": {
+        "ko": "사계절 마스터",
+        "en": null,
+        "ja": null
+      },
+      "condition": "seasonGoods",
+      "requiredCount": 32,
+      "collectionId": null,
+      "badgeImage": null,
+      "rewardType": "digitalBadge",
+      "enabled": false,
+      "status": "planned"
+    },
+    {
+      "id": "BADGE-ALL",
+      "type": "collection",
+      "name": {
+        "ko": "하늘냥 컬렉터",
+        "en": null,
+        "ja": null
+      },
+      "description": {
+        "ko": "하늘냥 컬렉터",
+        "en": null,
+        "ja": null
+      },
+      "condition": "collection",
+      "requiredCount": 83,
+      "collectionId": "COL-ALL",
+      "badgeImage": null,
+      "rewardType": "digitalBadge",
+      "enabled": false,
+      "status": "planned"
+    }
+  ],
+  "petShop": {
+    "enabled": false,
+    "items": [
+      {
+        "id": "F01",
+        "name": {
+          "ko": "고양이 쿠키",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "포만감 +15",
+          "en": null,
+          "ja": null
+        },
+        "category": "food",
+        "season": "common",
+        "priceCC": 10,
+        "consumable": true,
+        "effect": {
+          "satiety": 15
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "F02",
+        "name": {
+          "ko": "구름 푸딩",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "포만감 +25",
+          "en": null,
+          "ja": null
+        },
+        "category": "food",
+        "season": "common",
+        "priceCC": 20,
+        "consumable": true,
+        "effect": {
+          "satiety": 25
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "F03",
+        "name": {
+          "ko": "고양이용 우유",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "포만감 +10",
+          "en": null,
+          "ja": null
+        },
+        "category": "food",
+        "season": "common",
+        "priceCC": 15,
+        "consumable": true,
+        "effect": {
+          "satiety": 10
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "F04",
+        "name": {
+          "ko": "참치 간식",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "포만감 +35",
+          "en": null,
+          "ja": null
+        },
+        "category": "food",
+        "season": "common",
+        "priceCC": 30,
+        "consumable": true,
+        "effect": {
+          "satiety": 35
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "F05",
+        "name": {
+          "ko": "하늘색 마카롱",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "포만감 +15",
+          "en": null,
+          "ja": null
+        },
+        "category": "food",
+        "season": "common",
+        "priceCC": 15,
+        "consumable": true,
+        "effect": {
+          "satiety": 15
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "F06",
+        "name": {
+          "ko": "닭고기 간식",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "포만감 +30",
+          "en": null,
+          "ja": null
+        },
+        "category": "food",
+        "season": "common",
+        "priceCC": 25,
+        "consumable": true,
+        "effect": {
+          "satiety": 30
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "F07",
+        "name": {
+          "ko": "연어 큐브",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "포만감 +40",
+          "en": null,
+          "ja": null
+        },
+        "category": "food",
+        "season": "common",
+        "priceCC": 35,
+        "consumable": true,
+        "effect": {
+          "satiety": 40
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "F08",
+        "name": {
+          "ko": "구름 도시락",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "포만감 +45",
+          "en": null,
+          "ja": null
+        },
+        "category": "food",
+        "season": "common",
+        "priceCC": 40,
+        "consumable": true,
+        "effect": {
+          "satiety": 45
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "F09",
+        "name": {
+          "ko": "벚꽃 쿠키",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "포만감 +25",
+          "en": null,
+          "ja": null
+        },
+        "category": "food",
+        "season": "spring",
+        "priceCC": 20,
+        "consumable": true,
+        "effect": {
+          "satiety": 25
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "F10",
+        "name": {
+          "ko": "여름 구름 셔벗",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "포만감 +20",
+          "en": null,
+          "ja": null
+        },
+        "category": "food",
+        "season": "summer",
+        "priceCC": 20,
+        "consumable": true,
+        "effect": {
+          "satiety": 20
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "F11",
+        "name": {
+          "ko": "단풍 모양 비스킷",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "포만감 +30",
+          "en": null,
+          "ja": null
+        },
+        "category": "food",
+        "season": "autumn",
+        "priceCC": 25,
+        "consumable": true,
+        "effect": {
+          "satiety": 30
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "F12",
+        "name": {
+          "ko": "눈꽃 크림 간식",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "포만감 +30",
+          "en": null,
+          "ja": null
+        },
+        "category": "food",
+        "season": "winter",
+        "priceCC": 25,
+        "consumable": true,
+        "effect": {
+          "satiety": 30
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "T01",
+        "name": {
+          "ko": "실타래",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "기본 놀이",
+          "en": null,
+          "ja": null
+        },
+        "category": "toy",
+        "season": "common",
+        "priceCC": 50,
+        "consumable": false,
+        "effect": {
+          "label": "기본 놀이"
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "T02",
+        "name": {
+          "ko": "구름 인형",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "구름 인형 놀이",
+          "en": null,
+          "ja": null
+        },
+        "category": "toy",
+        "season": "common",
+        "priceCC": 80,
+        "consumable": false,
+        "effect": {
+          "label": "구름 인형 놀이"
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "T03",
+        "name": {
+          "ko": "고양이 낚싯대",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "낚싯대 놀이",
+          "en": null,
+          "ja": null
+        },
+        "category": "toy",
+        "season": "common",
+        "priceCC": 100,
+        "consumable": false,
+        "effect": {
+          "label": "낚싯대 놀이"
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "T04",
+        "name": {
+          "ko": "하트 공",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "공 굴리기",
+          "en": null,
+          "ja": null
+        },
+        "category": "toy",
+        "season": "common",
+        "priceCC": 60,
+        "consumable": false,
+        "effect": {
+          "label": "공 굴리기"
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "T05",
+        "name": {
+          "ko": "별빛 방울",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "방울 놀이",
+          "en": null,
+          "ja": null
+        },
+        "category": "toy",
+        "season": "common",
+        "priceCC": 80,
+        "consumable": false,
+        "effect": {
+          "label": "방울 놀이"
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "T06",
+        "name": {
+          "ko": "고양이 터널",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "숨바꼭질",
+          "en": null,
+          "ja": null
+        },
+        "category": "toy",
+        "season": "common",
+        "priceCC": 140,
+        "consumable": false,
+        "effect": {
+          "label": "숨바꼭질"
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "T07",
+        "name": {
+          "ko": "미니 캣타워",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "오르기",
+          "en": null,
+          "ja": null
+        },
+        "category": "toy",
+        "season": "common",
+        "priceCC": 180,
+        "consumable": false,
+        "effect": {
+          "label": "오르기"
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "T08",
+        "name": {
+          "ko": "구름 비눗방울",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "비눗방울 놀이",
+          "en": null,
+          "ja": null
+        },
+        "category": "toy",
+        "season": "common",
+        "priceCC": 90,
+        "consumable": false,
+        "effect": {
+          "label": "비눗방울 놀이"
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "T09",
+        "name": {
+          "ko": "벚꽃 바람개비",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "계절 놀이",
+          "en": null,
+          "ja": null
+        },
+        "category": "toy",
+        "season": "spring",
+        "priceCC": 100,
+        "consumable": false,
+        "effect": {
+          "label": "계절 놀이"
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "T10",
+        "name": {
+          "ko": "미니 비치볼",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "계절 놀이",
+          "en": null,
+          "ja": null
+        },
+        "category": "toy",
+        "season": "summer",
+        "priceCC": 100,
+        "consumable": false,
+        "effect": {
+          "label": "계절 놀이"
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "T11",
+        "name": {
+          "ko": "도토리 인형",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "계절 놀이",
+          "en": null,
+          "ja": null
+        },
+        "category": "toy",
+        "season": "autumn",
+        "priceCC": 100,
+        "consumable": false,
+        "effect": {
+          "label": "계절 놀이"
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "T12",
+        "name": {
+          "ko": "눈사람 인형",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "계절 놀이",
+          "en": null,
+          "ja": null
+        },
+        "category": "toy",
+        "season": "winter",
+        "priceCC": 100,
+        "consumable": false,
+        "effect": {
+          "label": "계절 놀이"
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "D01",
+        "name": {
+          "ko": "하트 쿠션",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "쿠션 장식",
+          "en": null,
+          "ja": null
+        },
+        "category": "furniture",
+        "season": "common",
+        "priceCC": 120,
+        "consumable": false,
+        "effect": {
+          "label": "쿠션 장식"
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "D02",
+        "name": {
+          "ko": "구름 침대",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "침대 장식",
+          "en": null,
+          "ja": null
+        },
+        "category": "furniture",
+        "season": "common",
+        "priceCC": 250,
+        "consumable": false,
+        "effect": {
+          "label": "침대 장식"
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "D03",
+        "name": {
+          "ko": "카페 테이블",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "테이블 장식",
+          "en": null,
+          "ja": null
+        },
+        "category": "furniture",
+        "season": "common",
+        "priceCC": 200,
+        "consumable": false,
+        "effect": {
+          "label": "테이블 장식"
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "D04",
+        "name": {
+          "ko": "별빛 무드등",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "조명 장식",
+          "en": null,
+          "ja": null
+        },
+        "category": "furniture",
+        "season": "common",
+        "priceCC": 180,
+        "consumable": false,
+        "effect": {
+          "label": "조명 장식"
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "D05",
+        "name": {
+          "ko": "하늘색 소파",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "소파 장식",
+          "en": null,
+          "ja": null
+        },
+        "category": "furniture",
+        "season": "common",
+        "priceCC": 280,
+        "consumable": false,
+        "effect": {
+          "label": "소파 장식"
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "D06",
+        "name": {
+          "ko": "고양이 러그",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "바닥 장식",
+          "en": null,
+          "ja": null
+        },
+        "category": "furniture",
+        "season": "common",
+        "priceCC": 120,
+        "consumable": false,
+        "effect": {
+          "label": "바닥 장식"
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "D07",
+        "name": {
+          "ko": "미니 책장",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "책장 장식",
+          "en": null,
+          "ja": null
+        },
+        "category": "furniture",
+        "season": "common",
+        "priceCC": 180,
+        "consumable": false,
+        "effect": {
+          "label": "책장 장식"
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "D08",
+        "name": {
+          "ko": "구름 창문",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "창문 장식",
+          "en": null,
+          "ja": null
+        },
+        "category": "furniture",
+        "season": "common",
+        "priceCC": 220,
+        "consumable": false,
+        "effect": {
+          "label": "창문 장식"
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "D09",
+        "name": {
+          "ko": "벚꽃 화분",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "계절 장식",
+          "en": null,
+          "ja": null
+        },
+        "category": "furniture",
+        "season": "spring",
+        "priceCC": 150,
+        "consumable": false,
+        "effect": {
+          "label": "계절 장식"
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "D10",
+        "name": {
+          "ko": "봄 피크닉 매트",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "계절 장식",
+          "en": null,
+          "ja": null
+        },
+        "category": "furniture",
+        "season": "spring",
+        "priceCC": 180,
+        "consumable": false,
+        "effect": {
+          "label": "계절 장식"
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "D11",
+        "name": {
+          "ko": "여름 파라솔",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "계절 장식",
+          "en": null,
+          "ja": null
+        },
+        "category": "furniture",
+        "season": "summer",
+        "priceCC": 220,
+        "consumable": false,
+        "effect": {
+          "label": "계절 장식"
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "D12",
+        "name": {
+          "ko": "바다 해먹",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "계절 장식",
+          "en": null,
+          "ja": null
+        },
+        "category": "furniture",
+        "season": "summer",
+        "priceCC": 250,
+        "consumable": false,
+        "effect": {
+          "label": "계절 장식"
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "D13",
+        "name": {
+          "ko": "단풍 미니 책상",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "계절 장식",
+          "en": null,
+          "ja": null
+        },
+        "category": "furniture",
+        "season": "autumn",
+        "priceCC": 220,
+        "consumable": false,
+        "effect": {
+          "label": "계절 장식"
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "D14",
+        "name": {
+          "ko": "가을 호박 조명",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "계절 장식",
+          "en": null,
+          "ja": null
+        },
+        "category": "furniture",
+        "season": "autumn",
+        "priceCC": 180,
+        "consumable": false,
+        "effect": {
+          "label": "계절 장식"
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "D15",
+        "name": {
+          "ko": "겨울 벽난로",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "계절 장식",
+          "en": null,
+          "ja": null
+        },
+        "category": "furniture",
+        "season": "winter",
+        "priceCC": 300,
+        "consumable": false,
+        "effect": {
+          "label": "계절 장식"
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "D16",
+        "name": {
+          "ko": "눈꽃 스노우볼",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "계절 장식",
+          "en": null,
+          "ja": null
+        },
+        "category": "furniture",
+        "season": "winter",
+        "priceCC": 250,
+        "consumable": false,
+        "effect": {
+          "label": "계절 장식"
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "C01",
+        "name": {
+          "ko": "하늘색 목도리",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "목 액세서리",
+          "en": null,
+          "ja": null
+        },
+        "category": "clothing",
+        "season": "common",
+        "priceCC": 150,
+        "consumable": false,
+        "effect": {
+          "label": "목 액세서리"
+        },
+        "slot": "neck",
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "C02",
+        "name": {
+          "ko": "벚꽃 장식",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "머리 장식",
+          "en": null,
+          "ja": null
+        },
+        "category": "clothing",
+        "season": "spring",
+        "priceCC": 200,
+        "consumable": false,
+        "effect": {
+          "label": "머리 장식"
+        },
+        "slot": "head",
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "C03",
+        "name": {
+          "ko": "여름 튜브",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "몸 장식",
+          "en": null,
+          "ja": null
+        },
+        "category": "clothing",
+        "season": "summer",
+        "priceCC": 200,
+        "consumable": false,
+        "effect": {
+          "label": "몸 장식"
+        },
+        "slot": "body",
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "C04",
+        "name": {
+          "ko": "단풍 모자",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "머리 장식",
+          "en": null,
+          "ja": null
+        },
+        "category": "clothing",
+        "season": "autumn",
+        "priceCC": 200,
+        "consumable": false,
+        "effect": {
+          "label": "머리 장식"
+        },
+        "slot": "head",
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "C05",
+        "name": {
+          "ko": "눈꽃 목도리",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "목 액세서리",
+          "en": null,
+          "ja": null
+        },
+        "category": "clothing",
+        "season": "winter",
+        "priceCC": 200,
+        "consumable": false,
+        "effect": {
+          "label": "목 액세서리"
+        },
+        "slot": "neck",
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "C06",
+        "name": {
+          "ko": "구름 리본",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "머리 장식",
+          "en": null,
+          "ja": null
+        },
+        "category": "clothing",
+        "season": "common",
+        "priceCC": 100,
+        "consumable": false,
+        "effect": {
+          "label": "머리 장식"
+        },
+        "slot": "head",
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "C07",
+        "name": {
+          "ko": "하트 머리핀",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "머리 장식",
+          "en": null,
+          "ja": null
+        },
+        "category": "clothing",
+        "season": "common",
+        "priceCC": 100,
+        "consumable": false,
+        "effect": {
+          "label": "머리 장식"
+        },
+        "slot": "head",
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "C08",
+        "name": {
+          "ko": "카페 앞치마",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "몸 의상",
+          "en": null,
+          "ja": null
+        },
+        "category": "clothing",
+        "season": "common",
+        "priceCC": 180,
+        "consumable": false,
+        "effect": {
+          "label": "몸 의상"
+        },
+        "slot": "body",
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "C09",
+        "name": {
+          "ko": "바리스타 모자",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "머리 장식",
+          "en": null,
+          "ja": null
+        },
+        "category": "clothing",
+        "season": "common",
+        "priceCC": 150,
+        "consumable": false,
+        "effect": {
+          "label": "머리 장식"
+        },
+        "slot": "head",
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "C10",
+        "name": {
+          "ko": "별빛 왕관",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "머리 장식",
+          "en": null,
+          "ja": null
+        },
+        "category": "clothing",
+        "season": "common",
+        "priceCC": 300,
+        "consumable": false,
+        "effect": {
+          "label": "머리 장식"
+        },
+        "slot": "head",
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "C11",
+        "name": {
+          "ko": "구름 날개",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "등 장식",
+          "en": null,
+          "ja": null
+        },
+        "category": "clothing",
+        "season": "common",
+        "priceCC": 300,
+        "consumable": false,
+        "effect": {
+          "label": "등 장식"
+        },
+        "slot": "back",
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "C12",
+        "name": {
+          "ko": "하늘색 잠옷",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "몸 의상",
+          "en": null,
+          "ja": null
+        },
+        "category": "clothing",
+        "season": "common",
+        "priceCC": 220,
+        "consumable": false,
+        "effect": {
+          "label": "몸 의상"
+        },
+        "slot": "body",
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "C13",
+        "name": {
+          "ko": "봄 나들이 가방",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "등 장식",
+          "en": null,
+          "ja": null
+        },
+        "category": "clothing",
+        "season": "spring",
+        "priceCC": 220,
+        "consumable": false,
+        "effect": {
+          "label": "등 장식"
+        },
+        "slot": "back",
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "C14",
+        "name": {
+          "ko": "여름 밀짚모자",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "머리 장식",
+          "en": null,
+          "ja": null
+        },
+        "category": "clothing",
+        "season": "summer",
+        "priceCC": 220,
+        "consumable": false,
+        "effect": {
+          "label": "머리 장식"
+        },
+        "slot": "head",
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "C15",
+        "name": {
+          "ko": "가을 니트",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "몸 의상",
+          "en": null,
+          "ja": null
+        },
+        "category": "clothing",
+        "season": "autumn",
+        "priceCC": 220,
+        "consumable": false,
+        "effect": {
+          "label": "몸 의상"
+        },
+        "slot": "body",
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "C16",
+        "name": {
+          "ko": "겨울 방울 모자",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "머리 장식",
+          "en": null,
+          "ja": null
+        },
+        "category": "clothing",
+        "season": "winter",
+        "priceCC": 220,
+        "consumable": false,
+        "effect": {
+          "label": "머리 장식"
+        },
+        "slot": "head",
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "B01",
+        "name": {
+          "ko": "기본 구름방",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "최초 제공",
+          "en": null,
+          "ja": null
+        },
+        "category": "background",
+        "season": "common",
+        "priceCC": 0,
+        "consumable": false,
+        "effect": {
+          "label": "최초 제공"
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "B02",
+        "name": {
+          "ko": "하늘고양이 카페",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "카페 공간",
+          "en": null,
+          "ja": null
+        },
+        "category": "background",
+        "season": "common",
+        "priceCC": 350,
+        "consumable": false,
+        "effect": {
+          "label": "카페 공간"
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "B03",
+        "name": {
+          "ko": "별빛 밤하늘",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "야간 공간",
+          "en": null,
+          "ja": null
+        },
+        "category": "background",
+        "season": "common",
+        "priceCC": 400,
+        "consumable": false,
+        "effect": {
+          "label": "야간 공간"
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "B04",
+        "name": {
+          "ko": "구름 정원",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "정원 공간",
+          "en": null,
+          "ja": null
+        },
+        "category": "background",
+        "season": "common",
+        "priceCC": 350,
+        "consumable": false,
+        "effect": {
+          "label": "정원 공간"
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "B05",
+        "name": {
+          "ko": "벚꽃 정원",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "계절 공간",
+          "en": null,
+          "ja": null
+        },
+        "category": "background",
+        "season": "spring",
+        "priceCC": 400,
+        "consumable": false,
+        "effect": {
+          "label": "계절 공간"
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "B06",
+        "name": {
+          "ko": "여름 바닷가",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "계절 공간",
+          "en": null,
+          "ja": null
+        },
+        "category": "background",
+        "season": "summer",
+        "priceCC": 400,
+        "consumable": false,
+        "effect": {
+          "label": "계절 공간"
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "B07",
+        "name": {
+          "ko": "단풍 숲속 카페",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "계절 공간",
+          "en": null,
+          "ja": null
+        },
+        "category": "background",
+        "season": "autumn",
+        "priceCC": 400,
+        "consumable": false,
+        "effect": {
+          "label": "계절 공간"
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      },
+      {
+        "id": "B08",
+        "name": {
+          "ko": "눈 내리는 오두막",
+          "en": null,
+          "ja": null
+        },
+        "description": {
+          "ko": "계절 공간",
+          "en": null,
+          "ja": null
+        },
+        "category": "background",
+        "season": "winter",
+        "priceCC": 400,
+        "consumable": false,
+        "effect": {
+          "label": "계절 공간"
+        },
+        "slot": null,
+        "assetRef": null,
+        "enabled": false,
+        "status": "planned"
+      }
+    ]
+  },
+  "petEconomy": {
+    "ruleVersion": "1.4",
+    "initialCC": 300,
+    "levelUpCC": 50,
+    "missionRangeCC": [
+      20,
+      100
+    ],
+    "missions": [],
+    "enabled": false
+  },
+  "miniGameRules": {
+    "ruleVersion": "1.4",
+    "enabled": false,
+    "dailyLimit": 5,
+    "dailyMaxCC": 500,
+    "resetTime": "09:00",
+    "timezone": "Asia/Seoul",
+    "carryOver": false,
+    "games": [
+      {
+        "id": "GAME-02",
+        "name": {
+          "ko": "하늘냥 찾기",
+          "en": null,
+          "ja": null
+        },
+        "minCC": 10,
+        "maxCC": 50,
+        "priority": "P0",
+        "enabled": false,
+        "scoreFormula": null
+      },
+      {
+        "id": "GAME-03",
+        "name": {
+          "ko": "굿즈 카드 맞추기",
+          "en": null,
+          "ja": null
+        },
+        "minCC": 10,
+        "maxCC": 60,
+        "priority": "P0",
+        "enabled": false,
+        "scoreFormula": null
+      },
+      {
+        "id": "GAME-01",
+        "name": {
+          "ko": "구름 받기",
+          "en": null,
+          "ja": null
+        },
+        "minCC": 10,
+        "maxCC": 70,
+        "priority": "P1",
+        "enabled": false,
+        "scoreFormula": null
+      },
+      {
+        "id": "GAME-04",
+        "name": {
+          "ko": "카페 음료 만들기",
+          "en": null,
+          "ja": null
+        },
+        "minCC": 10,
+        "maxCC": 80,
+        "priority": "P1",
+        "enabled": false,
+        "scoreFormula": null
+      },
+      {
+        "id": "GAME-05",
+        "name": {
+          "ko": "구름 점프",
+          "en": null,
+          "ja": null
+        },
+        "minCC": 10,
+        "maxCC": 100,
+        "priority": "P2",
+        "enabled": false,
+        "scoreFormula": null
+      }
+    ]
+  },
+  "membershipRules": {
+    "enabled": false,
+    "thresholds": [
+      0,
+      5,
+      15,
+      30
+    ],
+    "stampsPerReward": 10,
+    "eligibleOrderRule": null
+  }
+}
